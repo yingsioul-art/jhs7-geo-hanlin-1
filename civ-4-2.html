@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4-2 政府如何協助家庭發揮功能 · 七上公民段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="civ.html">← 回公民段考原題目錄</a>
+<header>
+  <div class="kick">七上公民　·　第 4 章　·　課本 p.198–201</div>
+  <h1>4-2 政府如何協助家庭發揮功能</h1>
+  <div class="sub">這一節有 <b>16</b> 題學校段考原題　·　答完會展開解析　·　其中 6 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 16 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-37" data-ans="A" data-src="official"><div class="qs"><span class="qn">1</span>右表是長青國的人口比例推估數據（老年人口比例：2014 年 10%、2020 年 14%、2026 年 20%）。面對此現象，該國政府提供許多相關的政策來協助，下列何者較不相關？</div><div class="fig"><img src="fig/hc/s112_1_2_q37.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>發放生育給付</button><button class="opt" data-k="B"><span class="k">B</span>興建銀髮住宅</button><button class="opt" data-k="C"><span class="k">C</span>增設安養中心</button><button class="opt" data-k="D"><span class="k">D</span>建構長照制度</button></div><div class="fb"></div><div class='why'><p>老年人口 14% 是高齡社會、20% 是超高齡社會（課本第 199 頁），這是人口老化的問題。銀髮住宅、安養中心、長照制度都是照顧老人。生育給付是因應少子化的政策，和老人比較不相關，選 A。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 37 題</div></div><div class="q" id="q-112-1-2-40" data-ans="B" data-src="official"><div class="qs"><span class="qn">2</span>由附圖新聞報導內容及我國相關法規判斷，下列敘述何者正確？（新聞：蘆洲一名男子酒後請 12 歲兒子買晚餐，只因不滿「肉圓沒加辣」，這個家暴慣犯就狠打妻兒，其妻以不堪同居虐待訴請離婚，並爭取兒子監護權。）</div><div class="fig"><img src="fig/hc/s112_1_2_q40.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>可依家庭暴力防治法，向地方法院聲請停止父親親權</button><button class="opt" data-k="B"><span class="k">B</span>男童未來可依民法請求法院免除或減輕扶養父親義務</button><button class="opt" data-k="C"><span class="k">C</span>政府可依民法所核發的保護令要求父親不得靠近妻兒</button><button class="opt" data-k="D"><span class="k">D</span>警察機關可以對實施暴力的不適任父親宣告停止親權</button></div><div class="fb"></div><div class='why'><p>課本第 191 頁：被父母家暴、遺棄的子女，可以請法院減輕或免除扶養義務，B 對。A 停止親權是依《民法》，不是家暴法；C 保護令是依《家庭暴力防治法》由法院核發，不是民法；D 警察不能宣告停止親權，要由法院決定（課本第 200 頁）。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 40 題</div></div><div class="q" id="q-112-1-2-44" data-ans="A" data-src="official"><div class="qs"><span class="qn">3</span>附圖是四個國家老年人口比例（幸福國 15%、快樂國 5%、健康國 10%、平安國 7%），依聯合國訂定的標準，哪一個國家已經達到「高齡社會」？</div><div class="fig"><img src="fig/hc/s112_1_2_q44.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>幸福國</button><button class="opt" data-k="B"><span class="k">B</span>快樂國</button><button class="opt" data-k="C"><span class="k">C</span>健康國</button><button class="opt" data-k="D"><span class="k">D</span>平安國</button></div><div class="fb"></div><div class='why'><p>65 歲以上人口占 7% 是高齡化社會、14% 是高齡社會、20% 是超高齡社會（課本第 199 頁）。超過 14% 的只有幸福國 15%，選 A。健康國 10%、平安國 7% 只到高齡化社會。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 44 題</div></div><div class="q" id="q-112-1-2-46" data-ans="A" data-src="official"><div class="qs"><span class="qn">4</span>下列新聞事件中，何者不適用《家庭暴力防治法》？</div><div class="fig"><img src="fig/hc/s112_1_2_q46.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>女嬰送私托滿身傷，疑遭托育人員虐待</button><button class="opt" data-k="B"><span class="k">B</span>啃老毒蟲要錢不成，暴打狂毆狠踹老母</button><button class="opt" data-k="C"><span class="k">C</span>恐怖情人緊迫盯梢，瘋狂傳訊恐嚇騷擾</button><button class="opt" data-k="D"><span class="k">D</span>悍妻長期情緒勒索，受虐男子寢食難安</button></div><div class="fb"></div><div class='why'><p>家暴法保護的是家庭成員，也包括前配偶、親密伴侶（課本第 200 頁）。B 兒子打媽媽、C 情人騷擾、D 妻子虐待丈夫都適用。A 托育人員不是家庭成員，不適用家暴法，選 A。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 46 題</div></div><div class="q" id="q-112-1-2-47" data-ans="D" data-src="official"><div class="qs"><span class="qn">5</span>根據以下兩人對話判斷，這是依據哪一項法律的規定？（員工：「孩子生病發燒，我必須請半天家庭照顧假，回家照顧。」主管：「依法請家庭照顧假不會影響到全勤獎金與考績，你趕快請假，不用擔心。」）</div><div class="fig"><img src="fig/hc/s112_1_2_q47.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>勞動基準法</button><button class="opt" data-k="B"><span class="k">B</span>家庭教育法</button><button class="opt" data-k="C"><span class="k">C</span>家庭暴力防治法</button><button class="opt" data-k="D"><span class="k">D</span>性別平等工作法</button></div><div class="fb"></div><div class='why'><p>課本第 198 頁：育嬰假是依《性別平等工作法》，讓上班的人也能照顧家庭。家庭照顧假也是這部法律保障的，選 D。家暴法管家庭暴力；家庭教育法、勞動基準法不是課本講這類假別時提到的法律。課本沒有直接寫「家庭照顧假」，要從「性別平等工作法讓工作和照顧家庭能兼顧」推。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 47 題</div></div><div class="q" id="q-113-1-2-38" data-ans="A" data-src="official"><div class="qs"><span class="qn">6</span>古時候強調：法不入家門，但現代強調保障人權，我國為防治家庭暴力，採行多種措施，如設置婦幼保護專線，安置庇護所，心理諮商輔導等等。如家人間有語言或肢體等暴力行為，請問受害人可向何機關尋求協助，及此機關將採取何種方式，來達到法律上的隔離效力？下列何者是正確的：</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>法院、核發保護令</button><button class="opt" data-k="B"><span class="k">B</span>警察局、核發保護令</button><button class="opt" data-k="C"><span class="k">C</span>社會局、安置庇護所</button><button class="opt" data-k="D"><span class="k">D</span>社會局、宣告停止親權</button></div><div class="fb"></div><div class='why'><p>課本第 200 頁：受家暴的人可以向法院聲請保護令（禁止施暴、不得靠近、不得騷擾），保護令由法院核發，選 A。警察局、社會局都不能核發保護令；停止親權也要由法院決定。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 38 題</div></div><div class="q" id="q-113-1-2-39" data-ans="D" data-src="official"><div class="qs"><span class="qn">7</span>根據家庭暴力防治法的規定：只要家庭成員間長期實施身體、精神或經濟上不法侵害行為，都是屬於被保護的對象！請問下列四人，何者符合規定？(甲)為分手而被前女友打斷手的阿強 (乙)和妹妹搶玩具不小心被推倒的小傑 (丙)阻止經常拿掃把打爺爺的爸爸…因而掃到颱風尾的阿發 (丁)經常被小姑和小叔羞辱的韓梅</div><div class="fig"><img src="fig/hc/s113_1_2_q39.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙丙丁</button><button class="opt" data-k="B"><span class="k">B</span>甲乙丙</button><button class="opt" data-k="C"><span class="k">C</span>乙丙丁</button><button class="opt" data-k="D"><span class="k">D</span>甲丙丁</button></div><div class="fb"></div><div class='why'><p>課本第 200 頁：被害人也包括前配偶、親密伴侶和目睹家暴的兒少。甲被前女友打（親密伴侶）、丙爸爸常打爺爺（晚輩虐待長輩，阿發也被打到）、丁長期被小姑小叔羞辱（精神上的侵害）都算。乙是兄妹搶玩具不小心推倒，不是長期的不法侵害。選 D（甲丙丁）。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 39 題</div></div><div class="q" id="q-113-1-2-41" data-ans="C" data-src="official"><div class="qs"><span class="qn">8</span>根據聯合國的定義：一國的老年人口（65 歲以上）的比率在 7% 以上，便進入「高齡化社會」；而我國預估於民國 115 年老年人口比率，將達到 20% 以上！請問畫線部分（老年人口比率將達到 20% 以上），我國將進入何種社會，何人答案正確？</div><div class="fig"><img src="fig/hc/s113_1_2_q41.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>政仁：高齡</button><button class="opt" data-k="B"><span class="k">B</span>正勇：樂齡化</button><button class="opt" data-k="C"><span class="k">C</span>永潔：超高齡</button><button class="opt" data-k="D"><span class="k">D</span>小愛：超越高齡</button></div><div class="fb"></div><div class='why'><p>7% 是高齡化社會、14% 是高齡社會、20% 是超高齡社會（課本第 199 頁）。20% 以上是超高齡社會，選 C。課本也寫我國 114 年老年人口已達 20.06%。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 41 題</div></div><div class="q" id="q-113-1-2-42" data-ans="D" data-src="official"><div class="lead">（承上題：我國老年人口比率將達到 20% 以上，進入超高齡社會。）</div><div class="qs"><span class="qn">9</span>面臨此現象，政府採取的因應措施，何者較不妥當？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>廣設老人安養中心</button><button class="opt" data-k="B"><span class="k">B</span>推動折衷家庭或三代同鄰，獎勵政策</button><button class="opt" data-k="C"><span class="k">C</span>採取青銀共居，讓外漂族年青人可以減少租金，共居老人有人陪伴及幫忙部分家務</button><button class="opt" data-k="D"><span class="k">D</span>利用傳播媒體向企業，積極募款，救助所有老人</button></div><div class="fb"></div><div class='why'><p>課本第 199 頁提到的政策是長期照顧、社區共餐、三代同鄰（一碗湯的距離）等。A 安養中心、B 三代同鄰、C 青銀共居，都讓老人有照顧、有人陪。D 靠媒體向企業募款「救助所有老人」不是政府該有的長期制度，也做不到，最不妥當，選 D。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 42 題</div></div><div class="q" id="q-113-1-2-43" data-ans="B" data-src="official"><div class="qs"><span class="qn">10</span>根據美國的統計，我國生育率是目前全球最低的，這也代表政府想改善少子化現象，是相當困難的。造成我國少子化現象嚴重的原因，有下列哪些？(甲)年輕人面對低薪高房價，不敢生 (乙)雖然可以請育嬰假，但沒有薪水，怕養不起 (丙)托育與教育費用太高 (丁) 因性別平權，且女性就業率提升，所以女性希望男性全職照顧孩子，造成男性怯步。最正確的是：</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙</button><button class="opt" data-k="B"><span class="k">B</span>甲丙</button><button class="opt" data-k="C"><span class="k">C</span>甲乙丙</button><button class="opt" data-k="D"><span class="k">D</span>甲乙丁</button></div><div class="fb"></div><div class='why'><p>課本第 198 頁：婚姻觀念改變、經濟和生活品質的考量，使生育率降低。甲低薪高房價、丙托育與教育費用太高，都是經濟考量，對。乙錯：請育嬰假期間可以領政府的育嬰留職停薪津貼，不是完全沒有收入；丁把少子化怪到女性要求男性全職照顧，沒有根據。選 B（甲丙）。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 43 題</div></div><div class="q" id="q-114-1-2-36" data-ans="D" data-src="ai"><div class="qs"><span class="qn">11</span>美美與國安是男女朋友，原本感情和睦，可是最近國安因投資失敗，脾氣變得十分暴躁，動不動就毆打或辱罵美美，美美屢次提出分手的要求，國安都不肯。根據上述內容，請問下列敘述何者正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>美美與國安沒有結婚，不適用家庭暴力防治法的規定</button><button class="opt" data-k="B"><span class="k">B</span>美美可向家暴防治中心聲請保護令，以遠離傷害</button><button class="opt" data-k="C"><span class="k">C</span>美美可撥打165 保護專線尋求協助</button><button class="opt" data-k="D"><span class="k">D</span>發現有家暴狀況時，我們可請警察協助處理</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>課本第 200 頁：家暴法的被害人也包括親密伴侶，A 錯；保護令要向「法院」聲請，B 錯；保護專線是 113，不是 165，C 錯。發現家暴可以請警察協助處理，D 對。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 36 題</div></div><div class="q" id="q-114-1-2-37" data-ans="B" data-src="ai"><div class="qs"><span class="qn">12</span>根據2025-02-18遠見雜誌報導:「中央情報局統計，截至 2024年，我國仍是全球生育率最低的國家。面對房價高漲、薪資停滯不前、物價持續攀升的現實，年輕人早已對結婚與買房望而卻步，更遑論撫養孩子所帶來的沉重負擔。在經濟壓力與生活成本雙重夾擊下，許多人難以承擔育兒的責任。」根據此報導內容，請選出下列敘述何者最正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>公共托育設施不足</button><button class="opt" data-k="B"><span class="k">B</span>勞動力將可能短缺</button><button class="opt" data-k="C"><span class="k">C</span>已邁入高齡化社會</button><button class="opt" data-k="D"><span class="k">D</span>出生嬰兒性別失衡</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p class='warn'>課本沒有直接寫「勞動力短缺」，這是從少子化推論的。</p><p>報導講的是生育率全球最低，也就是少子化。課本第 198 頁：少子化會讓未來年輕人扶養老人的負擔加重；年輕人變少，將來能工作的人也會變少，所以 B「勞動力將可能短缺」最合理。A 報導沒提托育設施；C 是老年人口的問題，報導沒講；D 報導沒提男嬰女嬰。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 37 題</div></div><div class="q" id="q-114-1-2-43" data-ans="D" data-src="ai"><div class="lead">遭受家暴 20 多年的曾莎，為了家庭的完整長期隱忍，然而因丈夫阿宗（化名）開始家暴兒子，決定勇敢求助，其向(甲)機關聲請保護令及心理諮商等服務，且此機關也依據(乙)法的規定，停止阿宗行使親權。一年後，小華順利與阿宗離婚，與孩子們展開嶄新的生活。</div><div class="qs"><span class="qn">13</span>請依據上文的內容，選出(甲)及(乙)各應為何？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲：家庭暴力防治中心　乙：家庭暴力防治法</button><button class="opt" data-k="B"><span class="k">B</span>甲：法院　乙：家庭暴力防治法</button><button class="opt" data-k="C"><span class="k">C</span>甲：社會局　乙：民法</button><button class="opt" data-k="D"><span class="k">D</span>甲：法院　乙：民法</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>保護令要向法院聲請，所以甲是法院（課本第 200 頁）。停止常施暴的父母行使親權，課本寫的是依《民法》由法院限制或禁止，所以乙是民法，選 D。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 43 題</div></div><div class="q" id="q-114-1-2-47" data-ans="C" data-src="ai"><div class="qs"><span class="qn">14</span>據內政部統計，截至今年2025 年9 月底我國(甲)歲以上老年人口數為461 萬6884 人，占19.80%，已邁入 (乙)社會，距離我國邁入(丙)社會，老年人口數突破 (丁)%僅一步之遙，也對社會各層面帶來挑戰。請選出下列何者最正確?<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲:60 歲</button><button class="opt" data-k="B"><span class="k">B</span>乙:高齡化</button><button class="opt" data-k="C"><span class="k">C</span>丙:超高齡</button><button class="opt" data-k="D"><span class="k">D</span>丁:21%</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 199 頁：65 歲以上（甲是 65，不是 60）占 7% 是高齡化社會、14% 是高齡社會、20% 是超高齡社會。19.80% 已超過 14%，是高齡社會（乙不是「高齡化」）；再到 20%（丁不是 21%）就進入超高齡社會（丙）。選 C。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 47 題</div></div><div class="q" id="q-114-1-2-48" data-ans="B" data-src="ai"><div class="lead">（承上題：我國老年人口已占 19.80%，即將邁入超高齡社會。）</div><div class="qs"><span class="qn">15</span>為因應上述相關現況，我國政府採取了一些措施，請選出下列何者選項有誤?<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>規畫老人安養政策，鼓勵民間成立老人日托中心</button><button class="opt" data-k="B"><span class="k">B</span>獎勵成立大家庭型態，讓老人由家庭成員照顧</button><button class="opt" data-k="C"><span class="k">C</span>設立福利機構，協助家庭發揮照顧功能</button><button class="opt" data-k="D"><span class="k">D</span>推動長照制度，讓家庭成員可得到暫時的喘息</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p>課本第 199 頁的政策是長期照顧制度、日間照顧、社區共餐等，讓照顧不只落在家人身上（A、C、D 對）。B「獎勵成立大家庭，讓老人由家庭成員照顧」不是課本提到的政策，現代家庭人力不足也做不到，選 B。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 48 題</div></div><div class="q" id="q-114-1-2-49" data-ans="D" data-src="ai"><div class="qs"><span class="qn">16</span>根據內政部的統計指標:「臺灣適婚年齡人口中有結婚的比例(有偶率)，自2014～2023 年連續9 年呈現下降的趨勢。其中，男性的有偶率從2014 年的37.55%下降至2023 年的29.83%。女性的有偶率從2014 年的 52.01%下降至2023 年的41.41%。女性的下降幅度大於男性」。因此開始有不少餐廳業者推出「單身友善餐廳」成為餐飲業全新戰場。依據上述內容，請問下列敘述何者最符合上述現象的產生？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>傳宗接代的觀念已經改變</button><button class="opt" data-k="B"><span class="k">B</span>勞動力需求增加，女性就業人數也大幅增加</button><button class="opt" data-k="C"><span class="k">C</span>現代社會進入都市化，形成居住及就業地點改變</button><button class="opt" data-k="D"><span class="k">D</span>自己可以自由選擇想過的生活，婚姻已不是絕對</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>有偶率下降＝結婚的人變少。課本第 202 頁：現代人的婚姻觀念轉變，出現不婚、晚婚等現象。D「可以自由選擇想過的生活，婚姻已不是絕對」最能說明。A 傳宗接代講的是生小孩；B、C 和結婚比例下降沒有直接關係。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 49 題</div></div></div>
+<div class="nav2"><a class="tiny" href="civ-4-1.html">← 4-1 家庭的功能與轉變</a><span></span></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="civ.html">← 回公民段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7civ-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=16;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

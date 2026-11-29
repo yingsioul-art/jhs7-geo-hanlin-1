@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-1 家庭中的親屬關係 · 七上公民段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="civ.html">← 回公民段考原題目錄</a>
+<header>
+  <div class="kick">七上公民　·　第 3 章　·　課本 p.186–187</div>
+  <h1>3-1 家庭中的親屬關係</h1>
+  <div class="sub">這一節有 <b>11</b> 題學校段考原題　·　答完會展開解析　·　其中 2 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 11 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-35" data-ans="D" data-src="official"><div class="qs"><span class="qn">1</span>阿健與康康的對話如附圖（阿健：「想想咱們倆還真有緣！」康康：「是啊！我們不只是高中麻吉、結拜兄弟，老婆還是親姊妹！」）。根據內容判斷，兩人的關係最有可能為何？</div><div class="fig"><img src="fig/hc/s112_1_2_q35.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>法定血親</button><button class="opt" data-k="B"><span class="k">B</span>旁系血親</button><button class="opt" data-k="C"><span class="k">C</span>親家</button><button class="opt" data-k="D"><span class="k">D</span>連襟</button></div><div class="fb"></div><div class='why'><p>兩人的老婆是親姊妹。對阿健來說，康康是「配偶（老婆）的血親（姊妹）的配偶」，這是姻親的第三種，俗稱連襟（課本第 187 頁），選 D。結拜兄弟不是法律上的血親，所以不是 A、B；親家是兩邊父母之間的稱呼。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 35 題</div></div><div class="q" id="q-112-1-2-36" data-ans="C" data-src="official"><div class="qs"><span class="qn">2</span>附圖為琪琪與其他四人所形成的關係：(甲)叔叔的妻子、(乙)丈夫的弟弟、(丙)哥哥的岳父、(丁)丈夫的弟弟的妻子。何者不屬於法律規定的姻親種類？</div><div class="fig"><img src="fig/hc/s112_1_2_q36.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲</button><button class="opt" data-k="B"><span class="k">B</span>乙</button><button class="opt" data-k="C"><span class="k">C</span>丙</button><button class="opt" data-k="D"><span class="k">D</span>丁</button></div><div class="fb"></div><div class='why'><p>姻親只有三種（課本第 187 頁）：甲叔叔的妻子＝血親的配偶；乙丈夫的弟弟＝配偶的血親；丁丈夫的弟弟的妻子＝配偶的血親的配偶（妯娌）。丙哥哥的岳父＝血親的配偶的血親，就像親家，法律上不算親屬，選 C。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 36 題</div></div><div class="q" id="q-112-1-2-38" data-ans="C" data-src="official"><div class="qs"><span class="qn">3</span>元旦假期將至，設籍花蓮的志明想帶著老婆、雙胞胎女兒與戶籍在台中的妹妹、媽媽與繼父一起搭火車去台東旅遊。台鐵公告「花東民眾實名制優先購票」服務：國民身分證字號 U 或 V 開頭的民眾，或半年前已設籍在花蓮、台東地區的國民，可優先以實名制登記購票，亦可幫其配偶與直系血親優先訂票。請問根據台鐵公告，他可用自己的身分證買到幾張票？</div><div class="fig"><img src="fig/hc/s112_1_2_q38.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>3 張</button><button class="opt" data-k="B"><span class="k">B</span>4 張</button><button class="opt" data-k="C"><span class="k">C</span>5 張</button><button class="opt" data-k="D"><span class="k">D</span>6 張</button></div><div class="fb"></div><div class='why'><p>能買的是志明本人＋配偶＋直系血親。本人 1、老婆 1（配偶）、雙胞胎女兒 2、媽媽 1（直系血親），共 5 張，選 C。妹妹是旁系血親；繼父沒有收養關係，是媽媽的配偶，對志明來說是姻親（課本第 186–187 頁），都不能幫忙買。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 38 題</div></div><div class="q" id="q-112-1-2-39" data-ans="D" data-src="official"><div class="qs"><span class="qn">4</span>課堂上，老師請同學運用家庭樹介紹自己的家庭型態與同住家人的親屬關係。小美繪製的家庭樹：阿公＝阿嬤，他們的孩子是媽媽和甲；爸爸＝媽媽，他們的孩子是小美（「＝」代表婚姻關係，「箭頭」代表親子關係）。以下小美的介紹內容，何者錯誤？</div><div class="fig"><img src="fig/hc/s112_1_2_q39.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>我的家庭型態為大家庭</button><button class="opt" data-k="B"><span class="k">B</span>圖中有一人是阿嬤的姻親</button><button class="opt" data-k="C"><span class="k">C</span>同住家人都是我的血親</button><button class="opt" data-k="D"><span class="k">D</span>甲與媽媽是妯娌</button></div><div class="fb"></div><div class='why'><p class='warn'>(A) 說是大家庭有討論空間（同住的是外祖父母、父母和媽媽的手足）；但 (D) 一定錯，官方答案選 D。</p><p>從圖看：媽媽和甲都是阿公阿嬤的孩子，所以甲是媽媽的兄弟姊妹。妯娌是「兄弟的妻子之間」的關係，媽媽和甲是手足，不是妯娌，D 錯（課本第 187 頁）。B 爸爸是阿嬤的女婿＝血親的配偶，是姻親；C 阿公、阿嬤、爸爸、媽媽、甲都和小美有血緣，都是血親。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 39 題</div></div><div class="q" id="q-112-1-2-43" data-ans="C" data-src="official"><div class="qs"><span class="qn">5</span>疫情解封後，彤彤全家決定到日本旅遊。附圖是她進入航空公司官網看到的預訂座位表（第 6 排：姑丈、甲、爺爺｜表哥、姑姑、丙、伯父；第 7 排：妹妹、乙、爸爸｜媽媽、丁、奶奶、伯母）。根據圖文與親屬關係判斷，下列敘述何者最正確？</div><div class="fig"><img src="fig/hc/s112_1_2_q43.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>姑姑想與某位姻親聊天，所以她應該換到甲座位</button><button class="opt" data-k="B"><span class="k">B</span>彤彤座位兩邊是直系血親，所以她應該在乙座位</button><button class="opt" data-k="C"><span class="k">C</span>爸爸想坐在旁系血親旁邊聊天，應該換到丙座位</button><button class="opt" data-k="D"><span class="k">D</span>表哥換座位後兩旁都是旁系血親，應換到丁座位</button></div><div class="fb"></div><div class='why'><p>丙在姑姑和伯父中間。姑姑和伯父都是爸爸的兄弟姊妹＝爸爸的旁系血親，所以爸爸換到丙，C 對。A 甲在姑丈（姑姑的配偶）和爺爺（姑姑的父親，直系血親）中間，沒有姻親；B 乙在妹妹（旁系血親）和爸爸中間；D 丁在媽媽（表哥的舅媽，姻親）和奶奶（表哥的外婆，直系血親）中間（課本第 186–187 頁）。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 43 題</div></div><div class="q" id="q-113-1-2-37" data-ans="D" data-src="official"><div class="qs"><span class="qn">6</span>芯朝到了假日，最喜歡做的事是：騎著 YOUBIKE 到新月橋上眺望大漢溪；今日他騎經過鹿角溪人工溼地時，停下來欣賞花草、與鳥類時….聽見有人在叫他名字！他定睛一看，原來是住在淡水的舅舅和他和前妻生的 6 歲【女兒】，及【半年前再婚的舅媽】。閒聊幾句後，就看到【外婆和外公】騎過來。請問畫線部分（【】內），芯朝沿途遇見的親戚和他，依序是屬於那些親屬關係？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>直系血親、姻親、姻親</button><button class="opt" data-k="B"><span class="k">B</span>旁系血親、沒關係、姻親</button><button class="opt" data-k="C"><span class="k">C</span>法定血親、姻親、旁系血親</button><button class="opt" data-k="D"><span class="k">D</span>旁系血親、姻親、直系血親</button></div><div class="fb"></div><div class='why'><p>舅舅的女兒是表妹，同血緣但沒有出生的直接關係＝旁系血親；舅媽是血親（舅舅）的配偶＝姻親；外婆外公和芯朝有出生的直接關係＝直系血親（課本第 186–187 頁），選 D。表妹是舅舅和前妻生的，一樣是血親。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 37 題</div></div><div class="q" id="q-113-1-2-47" data-ans="B" data-src="official"><div class="lead">時秋與紀淑自大二就認識，現已交往五年，決定互訂終身，步入禮堂。這日紀淑來到時秋家中一起聊結婚事宜。時秋媽媽和姑姑，正在廚房忙晚餐；來了許多親戚（親屬），都聚在客廳聊天。（人物介紹如圖：堂姊、祖母；沙發上的是叔叔全家；姑姑的兒子們和爺爺。）</div><div class="qs"><span class="qn">7</span>紀淑和時秋訂婚當天，雙方的父母第一次見面；時秋的爸媽很熱情的與紀淑的父母握手寒暄，且互稱親家。請問紀淑和時秋彼此父母的關係，在我國的親屬關係中是屬於何者？</div><div class="fig"><img src="fig/hc/s113_1_2_g46.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>姻親</button><button class="opt" data-k="B"><span class="k">B</span>沒有關係</button><button class="opt" data-k="C"><span class="k">C</span>直系血親</button><button class="opt" data-k="D"><span class="k">D</span>法定血親</button></div><div class="fb"></div><div class='why'><p>雙方父母互稱親家。課本第 187 頁：親家是「血親的配偶的血親」，不在姻親的三種裡面，法律上沒有親屬關係，選 B。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 47 題</div></div><div class="q" id="q-113-1-2-48" data-ans="B" data-src="official"><div class="lead">時秋與紀淑自大二就認識，現已交往五年，決定互訂終身，步入禮堂。這日紀淑來到時秋家中一起聊結婚事宜。時秋媽媽和姑姑，正在廚房忙晚餐；來了許多親戚（親屬），都聚在客廳聊天。（人物介紹如圖：堂姊、祖母；沙發上的是叔叔全家；姑姑的兒子們和爺爺。）</div><div class="qs"><span class="qn">8</span>請你根據上篇文章和圖裡的人物介紹，分辨出和時秋有血緣關係，但沒有直接出生關係的旁系血親，共有多少人？</div><div class="fig"><img src="fig/hc/s113_1_2_g46.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>8 個人</button><button class="opt" data-k="B"><span class="k">B</span>7 個人</button><button class="opt" data-k="C"><span class="k">C</span>6 個人</button><button class="opt" data-k="D"><span class="k">D</span>5 個人</button></div><div class="fb"></div><div class='why'><p class='warn'>要看圖數人：官方答案 7 人，是把沙發上叔叔的兩個孩子和另外站著的堂姊分開算。</p><p>旁系血親＝同血緣、但沒有出生的直接關係。圖中和時秋有血緣的旁系親屬：叔叔、叔叔的兩個孩子、堂姊、姑姑、姑姑的兩個兒子，共 7 人，選 B。祖母、爺爺是直系血親；嬸嬸是姻親（課本第 186–187 頁）。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 48 題</div></div><div class="q" id="q-113-1-2-50" data-ans="C" data-src="official"><div class="lead">時秋與紀淑自大二就認識，現已交往五年，決定互訂終身，步入禮堂。這日紀淑來到時秋家中一起聊結婚事宜。時秋媽媽和姑姑，正在廚房忙晚餐；來了許多親戚（親屬），都聚在客廳聊天。（人物介紹如圖：堂姊、祖母；沙發上的是叔叔全家；姑姑的兒子們和爺爺。）</div><div class="qs"><span class="qn">9</span>據時秋的姑姑說：他的嬸嬸當年是校花，追求者大排長龍。她選擇嫁給叔叔，都跌破大家眼鏡；事後得知她因為喜歡有很多親人相聚的熱鬧氣氛，而且最重的妯娌相處融洽。請問下列哪些選項是屬於妯娌關係？ (甲)姑姑和伯母 (乙)伯母和媽媽(丙)伯母與嬸嬸(丁)大舅媽和大姨媽。正確的是？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙丙</button><button class="opt" data-k="B"><span class="k">B</span>乙丙丁</button><button class="opt" data-k="C"><span class="k">C</span>乙丙</button><button class="opt" data-k="D"><span class="k">D</span>丙丁</button></div><div class="fb"></div><div class='why'><p>妯娌是兄弟的妻子之間的關係（配偶的血親的配偶，課本第 187 頁）。乙伯母和媽媽、丙伯母和嬸嬸，都是兄弟的太太，是妯娌。甲姑姑是爸爸的姊妹，和伯母不是妯娌；丁大姨媽是媽媽的姊妹，和大舅媽也不是。選 C（乙丙）。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 50 題</div></div><div class="q" id="q-114-1-2-35" data-ans="C" data-src="ai"><div class="qs"><span class="qn">10</span>布曉新昨天騎車經過路口左轉時未注意來車，與對向車子發生擦撞骨折緊急送醫院開刀。他的父親、叔父、伯母及阿姨，接到消息後都趕到醫院，護理師拿了「手術暨麻醉同意書」讓家屬簽名，同意書寫著：「本同意書可由本人、法定代理人、配偶、直系或旁系血親代為簽署。」請問：根據同意書的條件判斷，何者無法代為簽署同意書？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>父親</button><button class="opt" data-k="B"><span class="k">B</span>叔叔</button><button class="opt" data-k="C"><span class="k">C</span>伯母</button><button class="opt" data-k="D"><span class="k">D</span>阿姨</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>同意書寫可以由本人、法定代理人、配偶、直系或旁系血親簽。父親是直系血親，叔叔、阿姨是旁系血親，都可以簽。伯母是伯父的配偶＝血親的配偶，是姻親，不能簽（課本第 186–187 頁），選 C。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 35 題</div></div><div class="q" id="q-114-1-2-40" data-ans="B" data-src="ai"><div class="qs"><span class="qn">11</span>小圓和爸媽與親戚們在餐廳用餐，下圖為當時的座位配置圖（圓桌，從最上方順時針依序是：丁、嬸嬸、甲、姑姑、乙、伯父、丙、祖父）。若小圓的兩旁分別坐著她的姻親和旁系血親，而媽媽則坐在小圓旁系血親中間。請問：小圓和媽媽最有可能分別坐在哪一位置？<span class='tg ai'>非官方解答</span></div><div class="fig"><img src="fig/hc/s114_1_2_q40.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>小圓：乙、媽媽：甲</button><button class="opt" data-k="B"><span class="k">B</span>小圓：甲、媽媽：乙</button><button class="opt" data-k="C"><span class="k">C</span>小圓：丙、媽媽：丁</button><button class="opt" data-k="D"><span class="k">D</span>小圓：丁、媽媽：乙</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p>先看每個位子兩旁坐誰：甲在嬸嬸和姑姑中間；乙在姑姑和伯父中間；丙在伯父和祖父中間；丁在祖父和嬸嬸中間。對小圓來說，嬸嬸是姻親（叔叔的配偶），姑姑、伯父是旁系血親，祖父是直系血親。小圓兩旁要一個姻親、一個旁系血親 → 甲；媽媽坐在兩個旁系血親中間 → 乙。選 B。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 40 題</div></div></div>
+<div class="nav2"><span></span><a class="tiny" href="civ-3-2.html">3-2 家庭型態與生活模式 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="civ.html">← 回公民段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7civ-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=11;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

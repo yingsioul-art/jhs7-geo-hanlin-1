@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-2 家庭型態與生活模式 · 七上公民段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="civ.html">← 回公民段考原題目錄</a>
+<header>
+  <div class="kick">七上公民　·　第 3 章　·　課本 p.188–189</div>
+  <h1>3-2 家庭型態與生活模式</h1>
+  <div class="sub">這一節有 <b>4</b> 題學校段考原題　·　答完會展開解析　·　其中 2 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 4 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-49" data-ans="A" data-src="official"><div class="qs"><span class="qn">1</span>剛開學，導師請同學們在課堂上做簡短的自我介紹，請根據以下同學對家中成員的說明判斷，何人對其家庭型態的敘述最可能是正確的？</div><div class="fig"><img src="fig/hc/s112_1_2_q49.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>我和爸爸、媽媽，還有疼愛我的爺爺、奶奶住在一起，我的家是主幹家庭</button><button class="opt" data-k="B"><span class="k">B</span>爸過世後，媽媽帶著我再婚，我們和繼父同住、相處融洽，我的家是單親家庭</button><button class="opt" data-k="C"><span class="k">C</span>我除了國語還會說日語，因爸爸是日本人，來台多年，我的家是兩地家庭</button><button class="opt" data-k="D"><span class="k">D</span>爸媽因工作的關係，常年在外，我從小跟著爺爺奶奶生活，我的家是核心家庭</button></div><div class="fb"></div><div class='why'><p>A 父母加上爺爺奶奶＝折衷家庭，又叫主幹家庭（課本第 188 頁），正確。B 媽媽再婚和繼父同住是重組家庭；C 爸爸是外國人是跨國婚姻家庭，一家人住在一起不是兩地家庭；D 跟爺爺奶奶生活是隔代教養家庭。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 49 題</div></div><div class="q" id="q-113-1-2-49" data-ans="C" data-src="official"><div class="lead">時秋與紀淑自大二就認識，現已交往五年，決定互訂終身，步入禮堂。這日紀淑來到時秋家中一起聊結婚事宜。時秋媽媽和姑姑，正在廚房忙晚餐；來了許多親戚（親屬），都聚在客廳聊天。（人物介紹如圖：堂姊、祖母；沙發上的是叔叔全家；姑姑的兒子們和爺爺。）</div><div class="qs"><span class="qn">2</span>時秋的堂姊出國留學，於大前年和加拿大籍的泰瑞結婚，還沒有小孩。他的堂姊現在國內的外商公司上班，而泰瑞則在日本工作，大概兩個月會回來兩人溫馨的小窩一次。請問依敘述，時秋的堂姊和泰瑞所組成的家庭型態，並「非」下列何者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>通勤家庭</button><button class="opt" data-k="B"><span class="k">B</span>新住民家庭</button><button class="opt" data-k="C"><span class="k">C</span>重組家庭</button><button class="opt" data-k="D"><span class="k">D</span>兩地家庭</button></div><div class="fb"></div><div class='why'><p>堂姊和加拿大籍的泰瑞結婚＝跨國婚姻家庭（新住民家庭）；一個在臺灣上班、一個在日本工作＝兩地家庭（卷上也叫通勤家庭）（課本第 189 頁）。他們沒有帶著前一段婚姻的孩子再婚，不是重組家庭，選 C。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 49 題</div></div><div class="q" id="q-114-1-2-38" data-ans="C" data-src="ai"><div class="qs"><span class="qn">3</span>小英今年就讀高中一年級，原本她與父母、弟弟和爺爺奶奶及伯父伯母一起住在鄉下的房子裡(甲)。但因小英就學的關係，小英的父母討論後決定帶著小英及弟弟搬到小英就讀高中的都市居住(乙)。但過沒多久小英的爸爸找到了一個在海外的工作，所以她爸爸後來出國工作，只有放假時才會回來跟小英、小英母親及弟弟團聚(丙)。請問依據上述內容，小英的家庭型態變化為何？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲折衷家庭→乙核心家庭→丙隔代教養家庭</button><button class="opt" data-k="B"><span class="k">B</span>甲大家庭→乙折衷家庭→丙重組家庭</button><button class="opt" data-k="C"><span class="k">C</span>甲大家庭→乙核心家庭→丙通勤家庭</button><button class="opt" data-k="D"><span class="k">D</span>甲折衷家庭→乙核心家庭→丙通勤家庭</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p class='warn'>翰林課本用「兩地家庭」，卷上寫「通勤家庭」，指的是同一種。</p><p>甲：和父母、爺爺奶奶、伯父伯母一起住＝好幾個有血緣的小家庭住在一起＝大家庭。乙：只有父母和小英姊弟＝核心家庭（小家庭）。丙：爸爸到海外工作、放假才回來＝課本說的「兩地家庭」，卷上寫的「通勤家庭」就是這種（課本第 188–189 頁）。選 C。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 38 題</div></div><div class="q" id="q-114-1-2-41" data-ans="C" data-src="ai"><div class="qs"><span class="qn">4</span>何畢汶帶著前次婚姻的女兒小靜，與邱小姐結婚共組家庭。請問下列敘述何者正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>聯合家庭，是指夫妻一方帶著孩子與他人重組的家庭</button><button class="opt" data-k="B"><span class="k">B</span>何畢汶與邱小姐再次結婚，就成為彼此的姻親</button><button class="opt" data-k="C"><span class="k">C</span>此三人組成的家庭又稱繼親家庭</button><button class="opt" data-k="D"><span class="k">D</span>雖何畢汶娶了邱小姐，但小靜與邱小姐沒有任何關係</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>爸爸帶著前一段婚姻的孩子再婚，是重組家庭，又叫繼親家庭（課本第 189 頁），C 對。A 名稱錯；B 結婚後是配偶，不是姻親；D 小靜是邱小姐配偶的血親，是姻親，不是沒有關係。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 41 題</div></div></div>
+<div class="nav2"><a class="tiny" href="civ-3-1.html">← 3-1 家庭中的親屬關係</a><a class="tiny" href="civ-3-3.html">3-3 家庭成員的權利與義務 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="civ.html">← 回公民段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7civ-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=4;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

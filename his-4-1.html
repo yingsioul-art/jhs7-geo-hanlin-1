@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4-1 清初治臺政策與措施 · 七上歷史段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="his.html">← 回歷史段考原題目錄</a>
+<header>
+  <div class="kick">七上歷史　·　第 4 章　·　課本 p.128–131</div>
+  <h1>4-1 清初治臺政策與措施</h1>
+  <div class="sub">這一節有 <b>17</b> 題學校段考原題　·　答完會展開解析　·　其中 5 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 17 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-18" data-ans="B" data-src="official"><div class="lead">清帝國將臺灣納入版圖之後，陸續增加及調整臺灣行政區域及名稱如圖1到圖5（圖1：一府三縣，諸羅縣、臺灣縣、鳳山縣；圖2：多了彰化縣、淡水廳；圖3：東北部多了噶瑪蘭廳，諸羅縣改為嘉義縣；圖4：北部多了臺北府，東部也劃入行政區（卑南廳）；圖5：分成臺北府、臺灣府、臺南府和臺東直隸州）。</div><div class="qs"><span class="qn">1</span>由圖1到圖3的行政區演變，可以看出調整行政區的主要原因有那些？ (甲)為增加國家財政稅收 (乙)為壓制原住民的擴張 (丙)反抗官府的民變發生 (丁)外力接二連三的侵擾</div><div class="fig"><img src="fig/hc/s112_1_2_g18.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙</button><button class="opt" data-k="B"><span class="k">B</span>丙丁</button><button class="opt" data-k="C"><span class="k">C</span>甲丙</button><button class="opt" data-k="D"><span class="k">D</span>乙丁</button></div><div class="fb"></div><div class='why'><p class='warn'>噶瑪蘭廳的增設原因，課本寫的是「原漢衝突加上海盜入侵」；卷上把海盜歸成「外力侵擾」。</p><p>圖1到圖2 多了彰化縣、淡水廳，是朱一貴事件（民變）後增設的；圖2到圖3 多了噶瑪蘭廳，是因為漢人和平埔族衝突、加上海盜侵擾（課本第 130–131 頁）。課本強調：清廷不是為了發展需要，而是在民變或外力入侵後才增設行政區。所以選丙丁（B）。甲收稅、乙壓制原住民擴張都不是課本說的原因。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 18 題</div></div><div class="q" id="q-112-1-2-23" data-ans="B" data-src="official"><div class="qs"><span class="qn">2</span>「半線」是今彰化的舊稱，其由來為清帝國早期，藍鼎元隨堂兄藍廷珍來台平定「某一民變」，並提出一個主張：「諸羅地方遼闊，鞭長莫及，應畫虎尾溪以北，另設一縣，駐紮半線。」因此建議，清廷增設了彰化縣。請問，上述的民變應是指下列者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>郭懷一事件</button><button class="opt" data-k="B"><span class="k">B</span>朱一貴事件</button><button class="opt" data-k="C"><span class="k">C</span>林爽文事件</button><button class="opt" data-k="D"><span class="k">D</span>戴潮春事件</button></div><div class="fb"></div><div class='why'><p>題目說亂平後「另設一縣，駐紮半線」，清廷因此增設彰化縣。課本第 131 頁：朱一貴事件後增設彰化縣、淡水廳，選 B。林爽文事件後是諸羅改名嘉義；郭懷一事件是荷蘭時期的事。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 23 題</div></div><div class="q" id="q-112-1-2-30" data-ans="C" data-src="official"><div class="qs"><span class="qn">3</span>雲林縣「褒忠鄉」意指「褒獎忠義」、「嘉義縣」地名意為「嘉其義行」，皆是因其百姓協助清廷平定某一規模較大的民變而來。以上這些地名，是因哪一民變後而改名的？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>朱一貴事件</button><button class="opt" data-k="B"><span class="k">B</span>郭懷一事件</button><button class="opt" data-k="C"><span class="k">C</span>林爽文事件</button><button class="opt" data-k="D"><span class="k">D</span>戴潮春事件</button></div><div class="fb"></div><div class='why'><p>「嘉其義行」就是嘉許民眾協助平亂。課本第 131 頁：林爽文事件平定後，乾隆皇帝為了嘉許諸羅縣民眾協助平亂，把諸羅改名「嘉義」，選 C。朱一貴事件後是增設彰化縣、淡水廳。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 30 題</div></div><div class="q" id="q-112-1-2-33" data-ans="B" data-src="official"><div class="qs"><span class="qn">4</span>清康熙皇帝曾說「臺灣僅彈丸之地，得之無所加，不得無所損。」而最後康熙皇帝做出的決定，其關鍵因素為何？ (甲)戰略價值高，外國人將占領該地 (乙)國家領土主權完整 (丙)臺灣海外貿易興盛，可增加政府收入 (丁)土地肥沃，物產豐富</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙</button><button class="opt" data-k="B"><span class="k">B</span>甲丁</button><button class="opt" data-k="C"><span class="k">C</span>乙丙</button><button class="opt" data-k="D"><span class="k">D</span>丙丁</button></div><div class="fb"></div><div class='why'><p>康熙原本覺得臺灣是彈丸之地，後來採納施琅的意見。課本第 128 頁：臺灣土地肥沃、物產豐富，而且戰略地位重要，放棄會影響中國東南沿海的安全。所以是甲（戰略）和丁（土地肥沃、物產豐富），選 B。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 33 題</div></div><div class="q" id="q-112-1-3-28" data-ans="A" data-src="official"><div class="qs"><span class="qn">5</span>《重修臺灣縣志》中提到：渡海來臺者，常會遭到不肖掮客的罔顧性命，如：丟棄沙洲的「放生」、深陷泥淖的「種芋」、海上漂流的「餌魚」等。顯現當時渡海來臺的哪一種社會現象？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>民間偷渡來臺者眾多</button><button class="opt" data-k="B"><span class="k">B</span>械鬥與民變頻繁發生</button><button class="opt" data-k="C"><span class="k">C</span>西方列強常攻打臺灣</button><button class="opt" data-k="D"><span class="k">D</span>文教事業須仰賴中國</button></div><div class="fb"></div><div class='why'><p>「放生」「種芋」「餌魚」都是不肖掮客對偷渡客的手段。課本第 129 頁：渡臺禁令要申請證照、不准帶家眷，但清廷執行時緊時鬆，民間偷渡的情形始終不斷，選 A。</p></div><div class="from">112 學年度上學期　第 3 次段考　第 28 題</div></div><div class="q" id="q-113-1-2-20" data-ans="A" data-src="official"><div class="qs"><span class="qn">6</span>鄭克塽降清後，清廷對臺灣的棄留，意見不一。以皇帝為首的多數官員主張放棄臺灣，認為臺灣是孤懸海外的彈丸之地，一來統治不易，二來收不收入版圖對大清帝國也沒多大影響。而某官員則強烈反對放棄臺灣，力主保留。關於這段歷史，何人說法符合史實？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>晨威：被保留的關鍵因素之一是臺灣戰略價值高</button><button class="opt" data-k="B"><span class="k">B</span>林立：主張必須保留臺灣的官員是沈葆楨</button><button class="opt" data-k="C"><span class="k">C</span>傑憲：乾隆皇帝最後決定將臺灣納入中國版圖</button><button class="opt" data-k="D"><span class="k">D</span>俊麟：海外貿易興盛是力主留下臺灣的另一原因</button></div><div class="fb"></div><div class='why'><p>課本第 128、136 頁：清廷採納施琅的意見，理由是臺灣土地肥沃、物產豐富、戰略地位重要，1684 年（康熙 23 年）納入版圖，A 對。B 主張保留的是施琅，不是沈葆楨；C 是康熙不是乾隆；D 海外貿易興盛不是課本說的理由。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 20 題</div></div><div class="q" id="q-113-1-2-25" data-ans="A" data-src="official"><div class="qs"><span class="qn">7</span>昱珉翻閱《話說臺灣地名》時，發現在清領前期「竹圍、木柵、土城」等地名與城牆改建具有關聯性。關於這些地名的變化，其共同的原因為何？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>民變的發生</button><button class="opt" data-k="B"><span class="k">B</span>外國勢力的侵擾</button><button class="opt" data-k="C"><span class="k">C</span>軍屯的所在地</button><button class="opt" data-k="D"><span class="k">D</span>拓墾範圍的擴大</button></div><div class="fb"></div><div class='why'><p>竹圍、木柵、土城都和城牆越蓋越堅固有關。課本第 138 頁歷史探查：府城從沒有城牆 → 木柵 → 磚牆，是因為民變頻繁（林爽文事件後才建磚城），清廷要提高防禦，選 A。題目說的是清領前期，外國勢力侵擾是後期的事。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 25 題</div></div><div class="q" id="q-113-1-2-26" data-ans="A" data-src="official"><div class="qs"><span class="qn">8</span>彰化舊稱「半線」，意為臺灣南北交通要道中點。雍正皇帝在位時，此地增設一縣，並將其改名為彰化，意為「彰顯皇化」。究其原因，雍正年間增設彰化等行政區，是因哪一事件的發生？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>朱一貴事件</button><button class="opt" data-k="B"><span class="k">B</span>郭懷一事件</button><button class="opt" data-k="C"><span class="k">C</span>林爽文事件</button><button class="opt" data-k="D"><span class="k">D</span>戴潮春事件</button></div><div class="fb"></div><div class='why'><p>雍正年間增設彰化縣。課本第 131 頁：朱一貴事件後增設彰化縣、淡水廳，選 A。林爽文事件後是諸羅改名嘉義；郭懷一事件在荷蘭時期。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 26 題</div></div><div class="q" id="q-113-1-2-27" data-ans="C" data-src="official"><div class="qs"><span class="qn">9</span>因漢人移民的拓墾範圍不斷擴張，清廷經營臺灣是由南而北，由西而東陸續設置行政單位。而吳沙率領漢人成功進入此地區開墾，因而促使清廷增設那一行政區，為清領前期最晚設置的行政區？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>卑南廳</button><button class="opt" data-k="B"><span class="k">B</span>彰化縣</button><button class="opt" data-k="C"><span class="k">C</span>噶瑪蘭廳</button><button class="opt" data-k="D"><span class="k">D</span>淡水廳</button></div><div class="fb"></div><div class='why'><p>課本第 131 頁：嘉慶年間吳沙率領漢人開墾蛤仔難，因漢人與平埔族衝突、加上海盜侵擾，清廷增設噶瑪蘭廳，選 C。卑南廳到沈葆楨時期（後期）才有。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 27 題</div></div><div class="q" id="q-113-1-2-30" data-ans="B" data-src="official"><div class="qs"><span class="qn">10</span>清朝統治臺灣初期，為避免臺灣再度成為反清的基地，採取了「為防臺而治臺」的政策，頒布許多限制。對於當時的政策，何項敘述並不屬實？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>漢人不允許進入山區開墾</button><button class="opt" data-k="B"><span class="k">B</span>禁令執行嚴格，偷渡來臺者甚少</button><button class="opt" data-k="C"><span class="k">C</span>渡臺者不可攜帶家眷隨行</button><button class="opt" data-k="D"><span class="k">D</span>渡臺者必須申請證照</button></div><div class="fb"></div><div class='why'><p>課本第 129 頁：渡臺禁令要申請證照（D）、不准帶家眷（C）；劃界封山不准漢人進入番界（A）。但禁令執行時緊時鬆，偷渡始終不斷，B 說偷渡者甚少是錯的，選 B。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 30 題</div></div><div class="q" id="q-113-1-3-32" data-ans="C" data-src="official"><div class="lead">資料一：以「剿除貪官，拯救萬民」為號召，率眾起義，半月之內，接連攻克彰化、鳳山、諸羅、竹塹等城。資料二：乾隆皇為了嘉獎諸羅縣義民義舉，而將諸羅改名「嘉義」。資料三：「南忠勇、北義民」的客家義民信仰，因為保鄉衛土而犧牲生命的先民，以客家人居多，後來清廷敕封為「義民」、「忠勇之士」，各地方仕紳聯莊建廟奉祀，延續迄今。</div><div class="qs"><span class="qn">11</span>根據以上資料敘述，指的是下列哪一事件？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>郭懷一事件</button><button class="opt" data-k="B"><span class="k">B</span>朱一貴事件</button><button class="opt" data-k="C"><span class="k">C</span>林爽文事件</button><button class="opt" data-k="D"><span class="k">D</span>戴潮春事件</button></div><div class="fb"></div><div class='why'><p>關鍵是資料二：乾隆皇帝把諸羅改名嘉義。課本第 131 頁：林爽文事件平定後，為了嘉許諸羅縣民眾協助平亂，把諸羅改名「嘉義」，選 C。</p></div><div class="from">113 學年度上學期　第 3 次段考　第 32 題</div></div><div class="q" id="q-113-1-3-34" data-ans="B" data-src="official"><div class="lead">資料一：以「剿除貪官，拯救萬民」為號召，率眾起義，半月之內，接連攻克彰化、鳳山、諸羅、竹塹等城。資料二：乾隆皇為了嘉獎諸羅縣義民義舉，而將諸羅改名「嘉義」。資料三：「南忠勇、北義民」的客家義民信仰，因為保鄉衛土而犧牲生命的先民，以客家人居多，後來清廷敕封為「義民」、「忠勇之士」，各地方仕紳聯莊建廟奉祀，延續迄今。</div><div class="qs"><span class="qn">12</span>下列哪一項與此事件（林爽文事件）的後續發展沒有關係？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>臺南市赤崁樓所設置的清乾隆漢滿文御碑</button><button class="opt" data-k="B"><span class="k">B</span>臺北縣名變更為新北市</button><button class="opt" data-k="C"><span class="k">C</span>客家人的義民信仰</button><button class="opt" data-k="D"><span class="k">D</span>乾隆帝將平臺民變一事列入十全武功</button></div><div class="fb"></div><div class='why'><p>課本第 131 頁：林爽文事件後，乾隆皇帝撰文刻成石碑立在臺南赤崁樓前（A）；資料三的客家義民信仰（C）也和這次事件有關；乾隆把平定臺灣列為自己的武功（D）也是後續。臺北縣改名新北市是 2010 年的事，和林爽文事件無關，選 B。</p></div><div class="from">113 學年度上學期　第 3 次段考　第 34 題</div></div><div class="q" id="q-114-1-2-18" data-ans="D" data-src="ai"><div class="qs"><span class="qn">13</span>清帝國時期漢人的大量移入對於台灣原住民的生活影響甚鉅。清帝國前期原本以劃定番界的方式，希望減少原漢衝突，但之後卻又將番界重定，導致原住民的生存空間縮小。請同學依據所學判斷番界的移動是下列哪一個方向？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>由南向北</button><button class="opt" data-k="B"><span class="k">B</span>由東向西</button><button class="opt" data-k="C"><span class="k">C</span>由北向南</button><button class="opt" data-k="D"><span class="k">D</span>由西向東</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>課本第 129 頁：漢人常違禁越過番界開墾，清廷多次重定番界。漢人多在西部平原，原住民退往東邊的山區，番界一次次往山區推，就是由西向東移動，原住民的空間越來越小，選 D。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 18 題</div></div><div class="q" id="q-114-1-2-22" data-ans="A" data-src="ai"><div class="qs"><span class="qn">14</span>康熙皇帝曾對台灣有以下評論：「台灣僅彈丸之地，得之無所加，不得無所損。」可見起初並未重視台灣，但後來經過施琅等官員的建議後，決定將台灣納入清朝版圖。請問施琅力主留台的主因為何？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>以戰略而言可防守中國東南沿海</button><button class="opt" data-k="B"><span class="k">B</span>擔心荷蘭人再次佔領台灣</button><button class="opt" data-k="C"><span class="k">C</span>台灣是茶葉和樟腦的盛產區域</button><button class="opt" data-k="D"><span class="k">D</span>土地遼闊可再多鼓勵中國漢人移居</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (A)。</p><p>課本第 128 頁：施琅認為臺灣土地肥沃、物產豐富，而且戰略地位重要，放棄會影響中國東南沿海各省的安全，選 A。C 茶葉、樟腦是開港以後才重要；D 清初反而頒布渡臺禁令限制移民。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 22 題</div></div><div class="q" id="q-114-1-2-24" data-ans="D" data-src="ai"><div class="qs"><span class="qn">15</span>新竹有一著名的國定古蹟「迎曦門」，成為新竹著名的地標建築，就此古蹟的建造是因為清朝在此曾設置淡水廳，後因應防衛需要在道光年間由土城改建為石城，而迎曦門成為此城唯一留下的遺跡。請問以上之「淡水廳」是因下列哪一個歷史事件後所增設？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>牡丹社事件</button><button class="opt" data-k="B"><span class="k">B</span>林爽文事件</button><button class="opt" data-k="C"><span class="k">C</span>清法戰爭</button><button class="opt" data-k="D"><span class="k">D</span>朱一貴事件</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>課本第 131 頁：朱一貴事件後增設彰化縣、淡水廳，選 D。林爽文事件後是諸羅改名嘉義；牡丹社事件、清法戰爭是後期的外力事件。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 24 題</div></div><div class="q" id="q-114-1-2-30" data-ans="C" data-src="ai"><div class="qs"><span class="qn">16</span>清帝國時期是台灣史各時期中漢人移入人數最多的時刻，隨著大量漢人不斷定居台灣，終於成為台灣人口組成的絕大多數，以下關於清帝國時期的社會情況何者「錯誤」？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>由於渡台禁令的關係造成漢人男女比例失衡</button><button class="opt" data-k="B"><span class="k">B</span>台灣社會中「羅漢腳」比例高造成嚴重治安問題</button><button class="opt" data-k="C"><span class="k">C</span>清領初期設有番界，將生番、熟番皆阻隔於界外</button><button class="opt" data-k="D"><span class="k">D</span>來台灣的移民中又以福建和廣東兩省居多</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 129 頁圖說：番社采風圖畫的是「熟番」看守番界、攜帶武器巡邏，熟番是在界內幫清廷守界，所以 C 說生番、熟番都隔在界外，錯，選 C。A 渡臺禁令不准帶家眷造成男女比例失衡、B 羅漢腳是治安隱憂，都對。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 30 題</div></div><div class="q" id="q-114-1-2-31" data-ans="A" data-src="ai"><div class="qs"><span class="qn">17</span>清帝國統治台灣超過兩百年之久，其中地方行政規劃除了受到民變或外力事件的影響而更動，另外也可看出漢人移民來台拓墾的大致方向。請將以下行政單位的設置時間按先後順序排列： (甲)噶瑪蘭廳 (乙)彰化縣 (丙)鳳山縣 (丁)卑南廳<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>丙乙甲丁</button><button class="opt" data-k="B"><span class="k">B</span>乙丙甲丁</button><button class="opt" data-k="C"><span class="k">C</span>甲丙丁乙</button><button class="opt" data-k="D"><span class="k">D</span>丙丁乙甲</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (A)。</p><p>鳳山縣在 1684 年一府三縣時就有（課本第 130 頁）；彰化縣是朱一貴事件後增設（1727 年地圖已有）；噶瑪蘭廳是嘉慶年間（1812 年）；卑南廳到沈葆楨時期的行政區圖才出現（課本第 134 頁）。順序：丙鳳山 → 乙彰化 → 甲噶瑪蘭 → 丁卑南，選 A。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 31 題</div></div></div>
+<div class="nav2"><a class="tiny" href="his-3-2.html">← 3-2 鄭氏政權與原住民</a><a class="tiny" href="his-4-2.html">4-2 外力入侵與現代化建設 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="his.html">← 回歷史段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7his-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=17;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-3 家庭成員的權利與義務 · 七上公民段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="civ.html">← 回公民段考原題目錄</a>
+<header>
+  <div class="kick">七上公民　·　第 3 章　·　課本 p.190–191</div>
+  <h1>3-3 家庭成員的權利與義務</h1>
+  <div class="sub">這一節有 <b>9</b> 題學校段考原題　·　答完會展開解析　·　其中 3 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 9 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-45" data-ans="D" data-src="official"><div class="qs"><span class="qn">1</span>由附圖內容判斷，此項法律的實施目的為何？（附圖「現行法律規定」：家務工作——互為代理人，共同分擔；生活費——各依其經濟能力共同分擔；親權——依據子女的最佳利益決定。）</div><div class="fig"><img src="fig/hc/s112_1_2_q45.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>維護傳統家庭價值</button><button class="opt" data-k="B"><span class="k">B</span>協助家庭照顧功能</button><button class="opt" data-k="C"><span class="k">C</span>提倡主流家庭型態</button><button class="opt" data-k="D"><span class="k">D</span>建立家庭平權觀念</button></div><div class="fb"></div><div class='why'><p>表中都是夫妻一起分擔、一起決定，這是《民法》修法後的家庭平權（課本第 190–191 頁），選 D。A 傳統是以父親為主，剛好相反；表中沒有提倡某一種家庭型態。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 45 題</div></div><div class="q" id="q-112-1-2-48" data-ans="D" data-src="official"><div class="qs"><span class="qn">2</span>為了發揮家庭的功能，法律明確規範家庭成員間的權利義務關係。下列關於家庭成員間的權利義務關係之敘述，何者錯誤？</div><div class="fig"><img src="fig/hc/s112_1_2_q48.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>親權是父母對子女有保護教養的權利義務，但僅適用未成年子女</button><button class="opt" data-k="B"><span class="k">B</span>若父母沒有善盡照顧與扶養子女的義務，將會受到法律的處罰</button><button class="opt" data-k="C"><span class="k">C</span>為了促進婚姻和諧，夫妻互為代理人，要共同分擔家務與生活費用</button><button class="opt" data-k="D"><span class="k">D</span>從事全職家務勞動者由於沒有所得，無權自由使用部分家庭收入</button></div><div class="fb"></div><div class='why'><p>課本第 190 頁：不論是否外出工作，夫妻都有相等的經濟自主權，從事家務的人也可以自由使用部分家庭收入。D 說「無權」，錯，選 D。A 親權是對未成年子女；C 家務互為代理人、生活費共同分擔，都對。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 48 題</div></div><div class="q" id="q-112-1-2-50" data-ans="B" data-src="official"><div class="qs"><span class="qn">3</span>附圖為某國所做的「已婚女性平均每日從事家務時間調查報告」（女性本人／女性之配偶：做家事 2.22 小時／0.73 小時；照顧兒童 1.68 小時／0.55 小時；其他 0.51 小時／0.19 小時）。根據報告內容判斷，該國政府應加強宣傳下列哪一觀念？</div><div class="fig"><img src="fig/hc/s112_1_2_q50.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>提倡性別平等同工要同酬</button><button class="opt" data-k="B"><span class="k">B</span>均衡家庭事務男女的分配</button><button class="opt" data-k="C"><span class="k">C</span>強調職場工作的專業分工</button><button class="opt" data-k="D"><span class="k">D</span>女性的家務能力優於男性</button></div><div class="fb"></div><div class='why'><p>女性做家事、照顧兒童的時間大約都是配偶的三倍，家務分工不平均。課本第 190 頁：女性投入家務的時間普遍高於男性，要靠家庭平權、夫妻共同分擔，選 B。A 同工同酬講的是職場薪水；D 是刻板印象。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 50 題</div></div><div class="q" id="q-113-1-2-36" data-ans="A" data-src="official"><div class="qs"><span class="qn">4</span>飄伯年輕時好賭又玩，都沒有花任何心思在家裡，且到處留情！現今六十好幾，身染不治之症，才回故鄉去看自己四十年來，未曾照顧的兒子阿泰，且希望他養自己。他的兒子阿泰，非常生氣的將飄伯趕出去。請依敘述和法令規定，選出正確的？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>阿泰沒有義務扶養飄伯</button><button class="opt" data-k="B"><span class="k">B</span>飄伯可以依憲法告阿泰</button><button class="opt" data-k="C"><span class="k">C</span>飄伯早就被依刑法宣告，停止行使親權</button><button class="opt" data-k="D"><span class="k">D</span>阿泰沒有和飄伯在一起生活，所以無法繼承飄伯財產</button></div><div class="fb"></div><div class='why'><p class='warn'>依課本，要向法院請求才能減輕或免除扶養義務；官方答案 A「沒有義務扶養」是簡化的說法。</p><p>課本第 191 頁：成年子女應奉養父母，但被父母家暴、遺棄的，可以請法院減輕或免除扶養義務。飄伯四十年沒照顧兒子，阿泰可以不扶養他，選 A。B 憲法不是用來告家人的；C 題目沒有說飄伯被宣告停止親權；D 繼承和有沒有住在一起無關。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 36 題</div></div><div class="q" id="q-113-1-2-44" data-ans="D" data-src="official"><div class="lead">簡易自兩年前公司倒閉後，即在家照顧年邁的父母親，以及三歲的女兒小甜；而他老婆青青從婚前至今，都是貿易公司的主管，且工作繁忙，經常早出晚歸；加上假日偶而也去加班，所以兩人經常吵架，最後離婚！現兩人正為爭奪女兒的監護權，而打官司。</div><div class="qs"><span class="qn">5</span>請問小甜的監護權，依我國法律規定應如何判決？正確的是：</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>判給簡易；因為小甜大部分由他照顧</button><button class="opt" data-k="B"><span class="k">B</span>青青有經濟能力，才能養小甜，故判給青青</button><button class="opt" data-k="C"><span class="k">C</span>判給祖父母，最沒爭議，而且他們也很疼愛小甜</button><button class="opt" data-k="D"><span class="k">D</span>將依小甜的最佳利益，來做判定</button></div><div class="fb"></div><div class='why'><p>課本第 190 頁：父母對子女的親權共同行使，意見不一致時可以請法院依「子女的最佳利益」決定。法院不是只看誰照顧比較久、誰比較有錢，也不是交給祖父母，選 D。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 44 題</div></div><div class="q" id="q-113-1-2-45" data-ans="A" data-src="official"><div class="lead">簡易自兩年前公司倒閉後，即在家照顧年邁的父母親，以及三歲的女兒小甜；而他老婆青青從婚前至今，都是貿易公司的主管，且工作繁忙，經常早出晚歸；加上假日偶而也去加班，所以兩人經常吵架，最後離婚！現兩人正為爭奪女兒的監護權，而打官司。</div><div class="qs"><span class="qn">6</span>青青後來再婚，生下一男孩；她和她現任老公蓋瑞，都想要小孩姓自己姓氏；最後蓋瑞基於愛屋及烏，同意小孩姓青青姓氏。請問下列何者，是我國目前子女的姓氏法規的首要規定？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>登記前，以書面約定</button><button class="opt" data-k="B"><span class="k">B</span>登記前，由祖父母決定</button><button class="opt" data-k="C"><span class="k">C</span>未約定，由地政事務所決定</button><button class="opt" data-k="D"><span class="k">D</span>未約定，會先被開罰，事後再由里長抽籤決定</button></div><div class="fb"></div><div class='why'><p>課本第 190 頁的表：子女姓氏「由父母雙方協議，可書面約定從父姓或母姓」，要在出生登記前約定，選 A。祖父母、地政事務所、里長都沒有決定權。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 45 題</div></div><div class="q" id="q-114-1-2-39" data-ans="D" data-src="ai"><div class="qs"><span class="qn">7</span>依據行政院公布最新「性別圖像」，分析各項人口、婚姻與家庭狀況，結果顯示，在家務分工上平均每天無酬照顧時間，有配偶女性平均每日無酬照顧時間為4.41 小時，時間為其配偶或同居伴侶的三倍。請依據上述內容選出下列正確的選項？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>代表會提高女性結婚與生育的意願</button><button class="opt" data-k="B"><span class="k">B</span>代表女性的休閒與社交時間增加</button><button class="opt" data-k="C"><span class="k">C</span>代表女性才能兼顧家庭成員的發展與生活</button><button class="opt" data-k="D"><span class="k">D</span>代表我國仍需加強落實家庭平權</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>有配偶的女性照顧家人的時間是伴侶的三倍，家務分工不平均。課本第 190 頁：女性家務時間普遍高於男性，要落實家庭平權、夫妻共同分擔，選 D。B 照顧時間多，休閒反而少；A、C 都沒有根據。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 39 題</div></div><div class="q" id="q-114-1-2-45" data-ans="C" data-src="ai"><div class="qs"><span class="qn">8</span>我國從民國85 年開始陸續修訂了《民法》中有關以男性為主的相關條文，取而代之的是夫妻及親子平權的法條。請問下列何者說法最符合現在該法的基本精神？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>小梅:我結婚後需以我先生之住所為住所</button><button class="opt" data-k="B"><span class="k">B</span>小蘭:我的子女若不奉養我，其仍可擁有遺產繼承權</button><button class="opt" data-k="C"><span class="k">C</span>小竹:我結婚後可以不用冠夫姓了</button><button class="opt" data-k="D"><span class="k">D</span>小橘:夫妻財產只能由夫管理</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 190 頁的表：修法後夫妻可以各自保有本姓（不必冠夫姓），C 對。A 住所改為夫妻共同約定；D 財產可以選擇夫妻財產制，不是只能由丈夫管理。B 講的是繼承，和夫妻、親子平權的精神無關。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 45 題</div></div><div class="q" id="q-114-1-2-50" data-ans="B" data-src="ai"><div class="qs"><span class="qn">9</span>鄭任禎今年就讀國中7 年級，媽媽擔心他沉迷於手機網路遊戲會影響健康及課業，因此規定他每天最多只能玩 1 小時，假日最多3 小時，若違反規定則會沒收手機。請依據上述內容選出下列何者最正確?<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>鄭任禎媽媽的做法違反了家庭暴力防治法</button><button class="opt" data-k="B"><span class="k">B</span>鄭任禎媽媽在行使她保護及教養子女的權利及責任</button><button class="opt" data-k="C"><span class="k">C</span>依法鄭任禎媽媽不能管教鄭任禎</button><button class="opt" data-k="D"><span class="k">D</span>在我國父母若遺棄子女，子女仍有扶養父母的義務</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p>課本第 191 頁：父母對未成年子女有保護及教養的權利義務。媽媽限制玩手機是在教養孩子，B 對。A 合理管教不是家暴；C 父母可以管教；D 被父母遺棄的子女，可以請法院減輕或免除扶養義務。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 50 題</div></div></div>
+<div class="nav2"><a class="tiny" href="civ-3-2.html">← 3-2 家庭型態與生活模式</a><a class="tiny" href="civ-4-1.html">4-1 家庭的功能與轉變 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="civ.html">← 回公民段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7civ-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=9;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-2 鄭氏政權與原住民 · 七上歷史段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="his.html">← 回歷史段考原題目錄</a>
+<header>
+  <div class="kick">七上歷史　·　第 3 章　·　課本 p.123</div>
+  <h1>3-2 鄭氏政權與原住民</h1>
+  <div class="sub">這一節有 <b>5</b> 題學校段考原題　·　答完會展開解析　·　其中 1 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 5 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-24" data-ans="C" data-src="official"><div class="qs"><span class="qn">1</span>2016年蔡英文總統所提出的轉型正義，引發台南市原住民的抗議，認為台南火車站的鄭成功銅像是代表壓迫原住民的開端，故要求時任台南市長的賴清德予以拆除。檢視鄭氏與原住民的衝突為何而來，究其原因為下列何者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>麻豆社與鄭氏衝突最為激烈</button><button class="opt" data-k="B"><span class="k">B</span>強迫原住民加入反清勢力，引起原住民的反抗</button><button class="opt" data-k="C"><span class="k">C</span>積極開墾土地，使原住民生活空間受到威脅</button><button class="opt" data-k="D"><span class="k">D</span>原住民拒絕儒家文化，故許多人被鄭氏殺害</button></div><div class="fb"></div><div class='why'><p>課本第 123 頁：鄭氏時期來臺漢人增加、積極拓墾土地，壓縮原住民的生活空間，所以常起衝突，選 C。A 和鄭氏衝突最激烈的是中部的大肚王，麻豆社是和荷蘭人打仗；B、D 課本沒有這種說法，鄭氏反而在原住民部落設學校推行文教。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 24 題</div></div><div class="q" id="q-112-1-2-25" data-ans="A" data-src="official"><div class="qs"><span class="qn">2</span>17世紀台灣有一個原住民跨部落聯盟，勢力範圍主要在今日的中、彰、投一帶。荷蘭人統治台灣時，該組織曾領導部落反抗，最後妥協接受荷蘭人統治，失去獨立地位。鄭氏時期，遭鄭軍強力鎮壓，該組織至 18 世紀已消失瓦解。請問：上文中提到的部落聯盟，應是指下列何者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>大肚王國</button><button class="opt" data-k="B"><span class="k">B</span>麻豆王國</button><button class="opt" data-k="C"><span class="k">C</span>新港王國</button><button class="opt" data-k="D"><span class="k">D</span>牡丹王國</button></div><div class="fb"></div><div class='why'><p>中、彰、投一帶的跨部落聯盟，荷蘭時期反抗、鄭氏時期被鎮壓，就是「大肚王」（課本第 123 頁小幫手），選 A。麻豆社、新港社是臺南的部落，牡丹社在恆春半島。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 25 題</div></div><div class="q" id="q-113-1-2-18" data-ans="C" data-src="official"><div class="qs"><span class="qn">3</span>大航海時代，隨著不同的外來政權統治，對原住民生活所帶來的影響，何者敘述不正確？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>原住民的游耕方式受漢人影響漸轉為定耕</button><button class="opt" data-k="B"><span class="k">B</span>荷、西來臺後，因對鹿皮的需求，鹿隻大量減少</button><button class="opt" data-k="C"><span class="k">C</span>鄭氏時期因原住民接觸漢文化，原漢衝突大為減少</button><button class="opt" data-k="D"><span class="k">D</span>山區及東部地區原住民，仍維持其原本的生活方式</button></div><div class="fb"></div><div class='why'><p>課本第 123 頁：鄭氏時期漢人積極拓墾、壓縮原住民的生活空間，衝突反而常發生（和大肚王衝突最激烈）。C 說原漢衝突大為減少，錯，選 C。A 原住民學漢人農耕、B 鹿皮貿易使鹿變少、D 統治範圍外的原住民維持原本生活，都對。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 18 題</div></div><div class="q" id="q-113-1-2-32" data-ans="A" data-src="official"><div class="qs"><span class="qn">4</span>大肚王國曾是臺灣中部一個原住民跨部落聯盟，勢力範圍主要在今日的中、彰、投一帶。17 世紀因外來勢力不斷入侵其傳統領域，大肚王曾領導部落反抗，但仍被迫妥協。而後又遭另一外來勢力派兵鎮壓，至 18 世紀已消失瓦解。請問：上文中所提到的外來勢力有那些？ (甲)荷蘭人 (乙)西班牙人 (丙)日本人 (丁)鄭氏政權</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲丁</button><button class="opt" data-k="B"><span class="k">B</span>甲乙</button><button class="opt" data-k="C"><span class="k">C</span>乙丙</button><button class="opt" data-k="D"><span class="k">D</span>丙丁</button></div><div class="fb"></div><div class='why'><p>課本第 123 頁小幫手：荷蘭與鄭氏在臺期間，大肚王都曾領導部落反抗。17 世紀先反抗荷蘭、被迫妥協，後來被鄭氏派兵鎮壓，選 A（甲丁）。西班牙在北部，日本人沒有統治這裡。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 32 題</div></div><div class="q" id="q-114-1-2-21" data-ans="B" data-src="ai"><div class="qs"><span class="qn">5</span>隨著鄭氏政權在台灣勢力的擴張，勢必會與原住民產生互動。而面對與漢人文化差異懸殊的異民族，鄭氏政權主要採取下列何種統治方式？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>與原住民合作共同開發土地</button><button class="opt" data-k="B"><span class="k">B</span>以武力鎮壓方式討伐反抗的原住民</button><button class="opt" data-k="C"><span class="k">C</span>宣揚漢人信奉的宗教以期教化原住民</button><button class="opt" data-k="D"><span class="k">D</span>鼓勵漢人多與原住民通婚增進民族融合</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p class='warn'>課本同一節也提到鄭氏在部落設學校推行文教；但選項 C 寫的是「宗教」，所以推定 B。</p><p>課本第 123 頁：鄭氏時期漢人積極拓墾、壓縮原住民的生活空間，常起衝突，中部大肚王的勢力就是在鄭氏鎮壓下衰微。所以鄭氏面對反抗的原住民用武力鎮壓，選 B。A 不是合作；C 鄭氏推行的是文教（設學校），不是宗教；D 課本沒有這種政策。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 21 題</div></div></div>
+<div class="nav2"><a class="tiny" href="his-3-1.html">← 3-1 歐洲人與原住民</a><a class="tiny" href="his-4-1.html">4-1 清初治臺政策與措施 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="his.html">← 回歷史段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7his-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=5;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

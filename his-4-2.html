@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4-2 外力入侵與現代化建設 · 七上歷史段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="his.html">← 回歷史段考原題目錄</a>
+<header>
+  <div class="kick">七上歷史　·　第 4 章　·　課本 p.132–135</div>
+  <h1>4-2 外力入侵與現代化建設</h1>
+  <div class="sub">這一節有 <b>22</b> 題學校段考原題　·　答完會展開解析　·　其中 6 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 22 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-2-19" data-ans="A" data-src="official"><div class="lead">清帝國將臺灣納入版圖之後，陸續增加及調整臺灣行政區域及名稱如圖1到圖5（圖1：一府三縣，諸羅縣、臺灣縣、鳳山縣；圖2：多了彰化縣、淡水廳；圖3：東北部多了噶瑪蘭廳，諸羅縣改為嘉義縣；圖4：北部多了臺北府，東部也劃入行政區（卑南廳）；圖5：分成臺北府、臺灣府、臺南府和臺東直隸州）。</div><div class="qs"><span class="qn">1</span>由圖3到圖4東部廳縣的變化，說明下列何種事實？</div><div class="fig"><img src="fig/hc/s112_1_2_g18.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>開山撫番</button><button class="opt" data-k="B"><span class="k">B</span>開港通商</button><button class="opt" data-k="C"><span class="k">C</span>劃界封山</button><button class="opt" data-k="D"><span class="k">D</span>渡台禁令</button></div><div class="fb"></div><div class='why'><p>圖3 到圖4，東部多了廳縣，表示清廷開始管理東部和山區。課本第 134 頁：牡丹社事件後，沈葆楨廢除劃界封山，進行「開山撫番」，開闢北、中、南三條通往山區和東部的道路，選 A。劃界封山、渡臺禁令是前期的限制政策；開港通商和東部行政區無關。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 19 題</div></div><div class="q" id="q-112-1-2-20" data-ans="D" data-src="official"><div class="lead">清帝國將臺灣納入版圖之後，陸續增加及調整臺灣行政區域及名稱如圖1到圖5（圖1：一府三縣，諸羅縣、臺灣縣、鳳山縣；圖2：多了彰化縣、淡水廳；圖3：東北部多了噶瑪蘭廳，諸羅縣改為嘉義縣；圖4：北部多了臺北府，東部也劃入行政區（卑南廳）；圖5：分成臺北府、臺灣府、臺南府和臺東直隸州）。</div><div class="qs"><span class="qn">2</span>根據圖4到圖5的行政區演變，下列敘述何者不正確?</div><div class="fig"><img src="fig/hc/s112_1_2_g18.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>台灣建立行省</button><button class="opt" data-k="B"><span class="k">B</span>劉銘傳任台灣首任巡撫</button><button class="opt" data-k="C"><span class="k">C</span>清法戰爭波及台灣</button><button class="opt" data-k="D"><span class="k">D</span>沈葆楨實施開山撫番</button></div><div class="fb"></div><div class='why'><p>圖4 到圖5 是清法戰爭後臺灣建省，劉銘傳當首任巡撫（課本第 133 頁），A、B、C 都對。D 錯：開山撫番是沈葆楨在牡丹社事件後做的，是圖3 到圖4 那一次的事。題目找「不正確」，選 D。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 20 題</div></div><div class="q" id="q-112-1-2-22" data-ans="D" data-src="official"><div class="qs"><span class="qn">3</span>「石門古戰場」為某歷史事件關鍵戰役的發生地。當年，某敵國藉口琉球漁民遭殺害而出兵台灣，與原住民發生激烈衝突，原住民頭目等多名戰士奮戰而亡。明年適逢此事件將屆150週年，為彰顯原住民族捍衛家園的歷史意義，屏東縣政府通過將石門古戰場登錄為屏東縣史蹟。關於這個事件，下列敘述何者有誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>「敵國」指的是日本</button><button class="opt" data-k="B"><span class="k">B</span>此戰役為牡丹社事件</button><button class="opt" data-k="C"><span class="k">C</span>因此事件清帝國意識到台灣的重要性</button><button class="opt" data-k="D"><span class="k">D</span>此事件後清帝國正式併吞琉球</button></div><div class="fb"></div><div class='why'><p>琉球漁民被殺、敵國藉口出兵，是 1874 年的牡丹社事件，敵國是日本（課本第 132 頁），事件後清廷意識到臺灣的重要。D 錯：併吞琉球的是「日本」，不是清帝國。題目找「有誤」，選 D。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 22 題</div></div><div class="q" id="q-112-1-2-26" data-ans="A" data-src="official"><div class="qs"><span class="qn">4</span>沈葆楨被稱為是台灣近代化之路的首倡者，開創了台灣現代化的新頁。而劉銘傳則被譽為台灣近代化之父，治台政績彪炳。比較兩人在台推行新政的共通點，下列何者有誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>沈葆楨在清法戰後被派來台；劉銘傳則在牡丹社事件後來台</button><button class="opt" data-k="B"><span class="k">B</span>沈葆楨在南部修築砲台；劉銘傳在北部修築砲台</button><button class="opt" data-k="C"><span class="k">C</span>沈葆楨最早開闢通往東部的道路；劉銘傳則修築了第一條鐵路</button><button class="opt" data-k="D"><span class="k">D</span>兩人皆為清帝國自強運動時期的官員</button></div><div class="fb"></div><div class='why'><p>口訣：牡丹社事件→沈葆楨來臺；清法戰爭→劉銘傳（課本第 133、135 頁）。A 把兩人來臺的原因對調了，所以有誤，選 A。B 沈在安平、劉在基隆修炮臺；C 沈開三條通往山區和東部的道路、劉修基隆到臺北的鐵路，都對。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 26 題</div></div><div class="q" id="q-112-1-2-27" data-ans="B" data-src="official"><div class="qs"><span class="qn">5</span>黃鹿其是清帝國時期住在台北的羅漢腳，他生活在沈葆楨被派來治理台灣時期，他所生活的台灣不會出現下列哪一種景象？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>黃鹿其屬台北府管轄</button><button class="opt" data-k="B"><span class="k">B</span>可以到郵局去寄信給友人</button><button class="opt" data-k="C"><span class="k">C</span>許多漢人攜家帶眷來台灣開墾</button><button class="opt" data-k="D"><span class="k">D</span>政府派兵防守「億載金城」</button></div><div class="fb"></div><div class='why'><p>沈葆楨時期（1874 年以後）已經增設臺北府、廢除渡臺禁令（可以攜家帶眷）、修了億載金城，所以 A、C、D 都可能出現。郵局是建省後劉銘傳才設的（課本第 134 頁），沈葆楨時期還沒有，選 B。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 27 題</div></div><div class="q" id="q-112-1-2-28" data-ans="C" data-src="official"><div class="qs"><span class="qn">6</span>台南安平五洋行之一的「德記洋行」，為英商自清代以來在台灣成立的據點。1979年由台南市政府接收，整修後於洋行內設立台灣開拓史料蠟像館。請問：「洋行」可在台灣設立據點的背景為何？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>清帝國將台灣納入版圖</button><button class="opt" data-k="B"><span class="k">B</span>甲午戰後割讓給日本</button><button class="opt" data-k="C"><span class="k">C</span>英法聯軍後開港通商</button><button class="opt" data-k="D"><span class="k">D</span>清法戰後台灣建省</button></div><div class="fb"></div><div class='why'><p>洋行是外國商人開的公司。課本第 132 頁：英法聯軍之役清帝國戰敗，開放淡水、安平、雞籠、打狗為通商口岸，外國勢力再度進入臺灣，選 C。德記洋行所在的安平就是其中一個口岸。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 28 題</div></div><div class="q" id="q-112-1-3-24" data-ans="C" data-src="official"><div class="lead">19 世紀中葉，列強垂涎臺灣，因此在贏得與清朝的戰爭後，便要求臺灣必須開放港口以通商，此舉無形中帶動了臺灣的經濟發展，右圖為臺灣港口分布圖（圖上標了甲到庚七個港口）。</div><div class="qs"><span class="qn">7</span>清廷在臺灣地區首先開放通商的港口是右圖中哪四個？</div><div class="fig"><img src="fig/hc/s112_1_3_q24.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙丙丁</button><button class="opt" data-k="B"><span class="k">B</span>乙丙丁戊</button><button class="opt" data-k="C"><span class="k">C</span>甲乙丁戊</button><button class="opt" data-k="D"><span class="k">D</span>丁戊己庚</button></div><div class="fb"></div><div class='why'><p>課本第 132 頁：英法聯軍之役後開放淡水、安平、雞籠、打狗四個通商口岸。在圖上找：最北端的甲是雞籠、北部的乙是淡水、西南的丁是安平、最南邊的戊是打狗，選 C。丙在中部、己在東部、庚在澎湖，都不是第一批開放的港口。</p></div><div class="from">112 學年度上學期　第 3 次段考　第 24 題</div></div><div class="q" id="q-112-1-3-29" data-ans="A" data-src="official"><div class="qs"><span class="qn">8</span>大稻埕有一個「李春生紀念館」，紀念清代著名買辦～李春生，成功協助英商經營茶葉出口，與外商關係密切，有「番勢李仔春」的外號，請問當時清帝國哪一政策讓李春生有此開創事業版圖的機會？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>開港通商</button><button class="opt" data-k="B"><span class="k">B</span>渡臺禁令</button><button class="opt" data-k="C"><span class="k">C</span>「郊」商林立</button><button class="opt" data-k="D"><span class="k">D</span>劃界封山</button></div><div class="fb"></div><div class='why'><p>李春生協助英商經營茶葉出口。外國商人能來臺灣做生意，是因為英法聯軍之役後清廷開放通商口岸（課本第 132 頁），選 A。渡臺禁令、劃界封山是清初的限制政策，不會帶來外商。</p></div><div class="from">112 學年度上學期　第 3 次段考　第 29 題</div></div><div class="q" id="q-113-1-2-19" data-ans="D" data-src="official"><div class="qs"><span class="qn">9</span>屏東海洋生物博物館旁有座「明治七年討蕃軍本營地」的石碑及「大日本琉球藩民五十四名墓」，這是在日治時期才設置的。關於此石碑設置的背景，下列敘述何者有誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>此事件後，清帝國積極建設臺灣</button><button class="opt" data-k="B"><span class="k">B</span>日本合理化此事件為「保民義舉」之行</button><button class="opt" data-k="C"><span class="k">C</span>此事件後，臺灣由一府變成二府，增設臺北府</button><button class="opt" data-k="D"><span class="k">D</span>劉銘傳因此事件被派來臺，並修築恆春城</button></div><div class="fb"></div><div class='why'><p>「大日本琉球藩民五十四名墓」和討蕃軍本營地，都和 1874 年牡丹社事件有關（課本第 132 頁）。事件後清廷派沈葆楨來臺，增設臺北府等（課本第 134 頁），A、B、C 都對。D 錯：劉銘傳是清法戰爭時才來臺。題目找「有誤」，選 D。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 19 題</div></div><div class="q" id="q-113-1-2-21" data-ans="D" data-src="official"><div class="qs"><span class="qn">10</span>淡水英國領事館的創建，象徵西洋勢力的到達。隨著英國的商務拓展，領事館的地位更加重要。甚至還與清廷訂立「紅毛城永久租約」，將領事館設在紅毛城內。請問，西方勢力再度進入臺灣的背景為何？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>牡丹社事件後，英人來臺設領事館</button><button class="opt" data-k="B"><span class="k">B</span>臺灣建省後，開放外人自由貿易傳教</button><button class="opt" data-k="C"><span class="k">C</span>清法戰爭後，清朝簽約通商，准許各國來臺貿易</button><button class="opt" data-k="D"><span class="k">D</span>英法聯軍後，臺灣被迫開放淡水等通商口岸</button></div><div class="fb"></div><div class='why'><p>課本第 132 頁：英法聯軍之役後，清帝國被迫開放淡水、安平、雞籠、打狗為通商口岸，外國勢力再度進入臺灣，選 D。牡丹社事件、清法戰爭、臺灣建省都發生在開港之後。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 21 題</div></div><div class="q" id="q-113-1-2-22" data-ans="B" data-src="official"><div class="qs"><span class="qn">11</span>沈葆楨開啟了臺灣的近代化倡導之路，對臺灣歷史發展也有重大影響。關於沈葆楨在臺灣推行的新政，下列何者正確? (甲)開闢北中南三條連接臺灣南、北部的古道 (乙)推動「化番為民」及「開山撫番」政策，廢除「土牛溝」 (丙)開始架設電報線 (丁)修築第一座西式砲台「億載金城」，加強防務</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙</button><button class="opt" data-k="B"><span class="k">B</span>乙丁</button><button class="opt" data-k="C"><span class="k">C</span>甲丙</button><button class="opt" data-k="D"><span class="k">D</span>丙丁</button></div><div class="fb"></div><div class='why'><p>課本第 134–135 頁：沈葆楨廢除劃界封山、進行開山撫番（乙），在安平修第一座西式炮臺億載金城（丁），選 B。甲錯：三條道路是通往山區和東部，不是連接南北；丙電報線是劉銘傳架設的。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 22 題</div></div><div class="q" id="q-113-1-2-23" data-ans="C" data-src="official"><div class="qs"><span class="qn">12</span>法國文化部於1984 年舉辦「古蹟開放日」，迄今全球已有50 多個國家共襄盛舉。2020 年，臺灣也希望透過全國古蹟日活動的舉辦，增進新生世代保護文化資產的概念。新北市政府因此舉辦全國古蹟日，活動的主題為「回到1884---探訪滬尾之役歷史軌跡」。請問，「滬尾之役」是指哪一場戰役？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>英法聯軍</button><button class="opt" data-k="B"><span class="k">B</span>牡丹社事件</button><button class="opt" data-k="C"><span class="k">C</span>清法戰爭</button><button class="opt" data-k="D"><span class="k">D</span>甲午戰爭</button></div><div class="fb"></div><div class='why'><p>1884 年是清法戰爭的年份（課本第 133 頁），滬尾就是淡水，清法戰爭時法軍曾進攻基隆、淡水、澎湖，選 C。英法聯軍是 1857 年、牡丹社事件是 1874 年。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 23 題</div></div><div class="q" id="q-113-1-2-24" data-ans="B" data-src="official"><div class="lead">（上一題：「滬尾之役」是 1884 年清法戰爭時，法軍進攻淡水的戰役。）</div><div class="qs"><span class="qn">13</span>「滬尾之役」之後，對臺灣所造成的影響為何？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>清帝國開始積極建設臺灣</button><button class="opt" data-k="B"><span class="k">B</span>臺灣建立行省，不再隸屬於福建省</button><button class="opt" data-k="C"><span class="k">C</span>臺灣開了四個通商口岸</button><button class="opt" data-k="D"><span class="k">D</span>解除過去限制漢人來臺的禁令</button></div><div class="fb"></div><div class='why'><p>清法戰爭使清廷更重視臺灣，1885 年臺灣建省，劉銘傳為首任巡撫（課本第 133 頁），選 B。A 開始積極建設是牡丹社事件後就開始了；C 開港是英法聯軍後；D 廢除渡臺禁令是沈葆楨做的。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 24 題</div></div><div class="q" id="q-113-1-2-28" data-ans="B" data-src="official"><div class="qs"><span class="qn">14</span>臺東有「鐵花路」及「鐵花村」景點地名，是為了感謝《母親的教誨》作者胡適的父親「胡傳」(字鐵花)，調任臺東直隸州代理知州時，對當地的貢獻而得名。請問，胡鐵花應是在哪一時期調派至臺灣？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>沈葆楨治臺時期</button><button class="opt" data-k="B"><span class="k">B</span>劉銘傳治臺時期</button><button class="opt" data-k="C"><span class="k">C</span>臺灣納入版圖後</button><button class="opt" data-k="D"><span class="k">D</span>臺灣開港通商後</button></div><div class="fb"></div><div class='why'><p>胡傳當的是「臺東直隸州」的代理知州。課本第 134 頁：臺灣建省後，劉銘傳調整行政區，設置臺東直隸州，加強管理東部，所以是劉銘傳治臺時期以後的事，選 B。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 28 題</div></div><div class="q" id="q-113-1-2-29" data-ans="A" data-src="official"><div class="qs"><span class="qn">15</span>劉銘傳在臺六年，對臺灣的現代化有極大貢獻，被譽為「臺灣現代化之父」。綜觀他對臺灣的建設，下列敘述何者並非他的政績？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>開闢南迴公路等三條通往後山的道路</button><button class="opt" data-k="B"><span class="k">B</span>於淡水、基隆修築西式砲台</button><button class="opt" data-k="C"><span class="k">C</span>穿越獅球嶺隧道，往來於臺北到基隆的鐵路</button><button class="opt" data-k="D"><span class="k">D</span>在臺南、臺北架設電報線，並遠及海峽對岸的福州</button></div><div class="fb"></div><div class='why'><p>課本第 134–135 頁：開闢北、中、南三條通往山區和東部（後山）的道路是沈葆楨做的，不是劉銘傳，選 A。B 劉銘傳在基隆等地修炮臺；C 獅球嶺隧道、基隆到臺北的鐵路；D 電報線遠達福州，都是劉銘傳的建設。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 29 題</div></div><div class="q" id="q-114-1-2-20" data-ans="C" data-src="ai"><div class="qs"><span class="qn">16</span>清末受外力事件影響對臺灣的經營轉趨積極，使得台灣近代化的發展速度相較中國大陸各省快速。這些積極建設中又以交通建設可說影響最為深遠，以下對於此一時期臺灣交通的敘述，何者「錯誤」？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>清末完成基隆到新竹之間的鐵路</button><button class="opt" data-k="B"><span class="k">B</span>開辦郵政且架設電報線方便訊息傳遞</button><button class="opt" data-k="C"><span class="k">C</span>因劃界封山政策未開設通往東部的道路</button><button class="opt" data-k="D"><span class="k">D</span>購置輪船加強台灣對外的運輸</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 134–135 頁：沈葆楨廢除劃界封山，並開闢北、中、南三條通往山區和東部的道路。C 說沒開通往東部的道路，錯，選 C。A 基隆到臺北（劉銘傳）、臺北到新竹（繼任巡撫）在清末都完成了；B 郵政、電報，D 購置輪船，都是劉銘傳的建設。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 20 題</div></div><div class="q" id="q-114-1-2-23" data-ans="C" data-src="ai"><div class="qs"><span class="qn">17</span>基隆的法國公墓和澎湖的孤拔墓皆是清法戰爭在台留下的遺跡，而此次台灣人稱為「西仔反」的戰爭，就其爆發的經過和之後對台灣所造成的影響，下列敘述何者正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>清法雙方是因琉球問題發生戰爭</button><button class="opt" data-k="B"><span class="k">B</span>戰爭期間清朝派沈葆楨來台督辦軍務</button><button class="opt" data-k="C"><span class="k">C</span>戰後清朝決定將台灣建省</button><button class="opt" data-k="D"><span class="k">D</span>清朝被迫將台灣開港通商</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 133 頁：清法戰爭是法軍進攻清的藩屬越南引起的（A 琉球是牡丹社事件）；戰後 1885 年臺灣建省、劉銘傳為首任巡撫，C 對。B 沈葆楨是牡丹社事件時來臺；D 開港通商是英法聯軍之後，選 C。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 23 題</div></div><div class="q" id="q-114-1-2-26" data-ans="B" data-src="ai"><div class="qs"><span class="qn">18</span>清朝對於台灣原住民的統治政策長期以「劃界封山」為原則，以期減少衝突產生。但到了哪一個事件後改採「開山撫番」的策略？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>英法聯軍</button><button class="opt" data-k="B"><span class="k">B</span>牡丹社事件</button><button class="opt" data-k="C"><span class="k">C</span>林爽文事件</button><button class="opt" data-k="D"><span class="k">D</span>清法戰爭</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p>課本第 132、134 頁：牡丹社事件後，清廷改變「為防臺而治臺」，派沈葆楨來臺，廢除劃界封山、進行開山撫番，選 B。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 26 題</div></div><div class="q" id="q-114-1-2-28" data-ans="C" data-src="ai"><div class="qs"><span class="qn">19</span>1874 年，日本陸軍中將西鄉從道率三千多人登陸台灣恆春，此為日本近代以來首次海外對外征戰，日本稱為「台灣出兵」事件，日本和清朝雙方最後在北京簽約結束此一事件。以下關於這事件的敘述何者「錯誤」？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>此事件在台灣方面稱為「牡丹社事件」</button><button class="opt" data-k="B"><span class="k">B</span>此事件的爆發與琉球人民在台遇害有關</button><button class="opt" data-k="C"><span class="k">C</span>清朝曾派沈葆楨率清朝軍隊戰勝在台日軍</button><button class="opt" data-k="D"><span class="k">D</span>事件後清朝改變了對原住民的治理政策</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>課本第 132 頁：1874 年日本以琉球人被殺為藉口出兵牡丹社等部落（A、B 對）；最後清日簽約，清承認日本出兵是「保民義舉」，不是清軍打贏。沈葆楨是事件後來臺強化防務，C 錯，選 C。D 事件後改採開山撫番，對。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 28 題</div></div><div class="q" id="q-114-1-2-33" data-ans="D" data-src="ai"><div class="qs"><span class="qn">20</span>清末受到外國勢力進攻台灣的影響，使得清帝國對台灣的統治政策加以改變，並且開啟一系列的重要建設，其中又以沈葆楨和劉銘傳兩位重要官員的影響最大，請問以下建設或統治政策哪些是兩人共同的做法？ (甲)興建鐵路 (乙)增設行政區劃 (丙)建新式砲台 (丁)設郵政總局 (戊)實施開山撫番<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲乙丙丁戊</button><button class="opt" data-k="B"><span class="k">B</span>丙丁戊</button><button class="opt" data-k="C"><span class="k">C</span>甲乙丙</button><button class="opt" data-k="D"><span class="k">D</span>乙丙戊</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p class='warn'>課本只寫沈葆楨「開山撫番」，沒有寫劉銘傳也做（劉銘傳其實延續了這項政策）；四個選項中只有 D 不含劉銘傳獨有的鐵路、郵政，所以推定 D。</p><p>課本第 134 頁的比較表：兩人都調整、增設行政區（乙），都修西式炮臺（丙，沈在安平、劉在基隆）。鐵路（甲）、郵政總局（丁）只有劉銘傳做。選項中只有 D 沒有甲和丁，選 D。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 33 題</div></div><div class="q" id="q-114-1-2-34" data-ans="C" data-src="ai"><div class="qs"><span class="qn">21</span>下圖為清帝國時期光緒初年的台灣行政圖（二府八縣四廳，光緒元年，西元 1875 年），其中最大的改變為北台灣新設台北府，以及恆春縣的設置。有關此次行政區域的調整，是受到哪一個事件的影響？<span class='tg ai'>非官方解答</span></div><div class="fig"><img src="fig/hc/s114_1_2_q34.webp" alt="原卷附圖" loading="lazy"></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>林爽文事件</button><button class="opt" data-k="B"><span class="k">B</span>英法聯軍</button><button class="opt" data-k="C"><span class="k">C</span>牡丹社事件</button><button class="opt" data-k="D"><span class="k">D</span>清法戰爭</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (C)。</p><p>光緒元年（1875 年）新設臺北府、恆春縣，是牡丹社事件後沈葆楨來臺調整行政區的結果（課本第 134 頁：沈葆楨增設臺北府）。恆春就在牡丹社事件發生的恆春半島，選 C。清法戰爭後是建省、改成三府。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 34 題</div></div><div class="q" id="q-114-1-3-19" data-ans="A" data-src="official"><div class="lead">十九世紀中期，清帝國被迫開放臺灣通商，沿岸數地陸續成為國際貿易港口。外國商人紛紛抵達臺灣設立洋行進出口商品。福建人李春生，因貿易的機會來到臺灣。他發現淡水附近的丘陵地帶氣候涼爽，非常適合種植某作物。他向外國技師學習相關製程技術，並帶領當地種植者改進加工方式，使得這項產品的香味更穩定、品質更一致。數年後，經改良的這項臺灣產品深受美國市場喜愛，訂單源源不絕。淡水港因此成為重要的出口口岸，許多農民也投入種植，使得這項產品成為當時臺灣出口量最大的商品。李春生的成功，不僅代表一個人的努力，更反映臺灣在開港通商後開始走向世界。與外國的接觸，讓臺灣產業有了新的方向。</div><div class="qs"><span class="qn">22</span>文中所提及臺灣開放的港口不包含下列哪一個？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>鹿港</button><button class="opt" data-k="B"><span class="k">B</span>打狗</button><button class="opt" data-k="C"><span class="k">C</span>淡水</button><button class="opt" data-k="D"><span class="k">D</span>雞籠</button></div><div class="fb"></div><div class='why'><p>課本第 132 頁：英法聯軍之役後開放的通商口岸是淡水、安平、雞籠、打狗四個。鹿港不在裡面，選 A。</p></div><div class="from">114 學年度上學期　第 3 次段考　第 19 題</div></div></div>
+<div class="nav2"><a class="tiny" href="his-4-1.html">← 4-1 清初治臺政策與措施</a><span></span></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="his.html">← 回歷史段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7his-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=22;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-1 歐洲人與原住民 · 七上歷史段考原題</title>
+<style>
+:root{--paper:#f7f6f2;--ink:#22201f;--ink2:#5b5651;--line:#ddd7cc;
+ --accent:#1f6f5c;--accent2:#0e4c3f;--warm:#b5762a;--ok:#1f7a4d;--no:#b3402f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font:16px/1.85 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.wrap{max-width:780px;margin:0 auto;padding:26px 20px 90px}
+a.back{display:inline-block;color:var(--ink2);text-decoration:none;font-size:14px}
+a.back:hover{color:var(--accent)}
+header{text-align:center;padding:12px 0 4px}
+.kick{font-size:12px;letter-spacing:.18em;color:var(--accent);font-weight:700}
+h1{font-size:25px;margin:.25em 0 .3em;line-height:1.5}
+.sub{color:var(--ink2);font-size:14.5px}
+.bar{position:sticky;top:0;z-index:9;background:rgba(247,246,242,.94);
+ backdrop-filter:blur(6px);border-bottom:1px solid var(--line);
+ margin:18px -20px 0;padding:9px 20px;display:flex;align-items:center;gap:12px;font-size:14px}
+.bar .tr{flex:1;height:8px;background:#eceae4;border-radius:99px;overflow:hidden}
+.bar .fl{height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.bar b{color:var(--accent2);font-variant-numeric:tabular-nums}
+.ch{margin:32px 0 0}
+.ch>h2{font-size:20px;margin:0 0 6px;padding-bottom:7px;border-bottom:2px solid var(--warm)}
+.chn{font-size:14.5px;color:var(--ink2);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:11px}
+a.card{display:block;text-decoration:none;color:inherit;background:#fff;
+ border:1px solid var(--line);border-radius:13px;padding:14px 16px;transition:.14s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 5px 16px rgba(31,111,92,.09)}
+a.card .cn{font-size:16.5px;font-weight:700;line-height:1.5}
+a.card .cp{font-size:12.5px;color:#fff;background:var(--accent);border-radius:99px;
+ padding:2px 10px;display:inline-block;margin-top:7px}
+a.card .cm{font-size:13px;color:var(--ink2);margin-top:9px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+a.card .pr{flex:1;min-width:72px;height:6px;background:#eceae4;border-radius:99px;overflow:hidden}
+a.card .pr i{display:block;height:100%;width:0;background:var(--ok);border-radius:99px}
+a.card .dn{color:var(--ok);font-weight:700}
+.sec{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:16px 0}
+.q{border-top:1px dashed var(--line);padding:15px 0 4px}
+.sec>.q:first-of-type{border-top:0}
+.qs{font-size:15.5px;line-height:1.8}
+.lead{font-size:14px;color:#5b4a2e;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:8px;padding:8px 12px;margin:0 0 9px}
+.qn{display:inline-block;min-width:25px;height:25px;line-height:25px;text-align:center;
+ font-size:12.5px;font-weight:700;color:#fff;background:var(--ink2);border-radius:99px;margin-right:8px}
+.tg{display:inline-block;font-size:11.5px;border-radius:99px;padding:0 8px;margin-left:8px;vertical-align:2px}
+.tg.ai{background:#eef1f6;color:#3d5170;border:1px solid #c9d3e3}
+.tg.cx{background:#fdf2f0;color:var(--no);border:1px solid #efc9c1}
+.opts{display:flex;flex-direction:column;gap:7px;margin:10px 0 0}
+.opt{text-align:left;font:inherit;font-size:14.5px;cursor:pointer;background:#fbfaf7;
+ border:1.5px solid var(--line);border-radius:9px;padding:9px 13px;transition:.12s;color:var(--ink)}
+.opt:hover:not(.done){border-color:var(--accent);background:#fff}
+.opt .k{font-weight:700;color:var(--ink2);margin-right:8px}
+.opt.done{cursor:default}
+.opt.right{border-color:var(--ok);background:#f0f8f3}
+.opt.pick{box-shadow:0 0 0 2px rgba(179,64,47,.22)}
+.opt.wrong{border-color:var(--no);background:#fdf2f0}
+.fb{font-size:14px;margin-top:8px;display:none}
+.fb.on{display:block}
+.fb.y{color:var(--ok)}.fb.n{color:var(--no)}
+.from{font-size:12.5px;color:#8a8378;margin-top:6px}
+.why{display:none;margin:10px 0 0;background:#fdf6ea;border:1px solid #e8d5b0;
+ border-radius:11px;padding:13px 16px;font-size:14.5px;line-height:1.85}
+.why.on{display:block;animation:up .3s ease}
+.why p{margin:.45em 0}
+.why .dual{background:#fff;border-left:4px solid var(--no);padding:6px 11px;border-radius:6px}
+.why .unoff{background:#eef1f6;border-left:4px solid #3d5170;padding:6px 11px;border-radius:6px;color:#2e3f5a}
+.why .warn{color:#8a5717}
+@keyframes up{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.fig{margin:11px 0 0;display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.fig img{max-width:100%;max-height:420px;border:1px solid var(--line);border-radius:8px;background:#fff;padding:4px}
+.tiny{font:inherit;font-size:13.5px;cursor:pointer;background:#fff;border:1px solid var(--line);
+ border-radius:8px;padding:6px 14px;color:var(--ink2);text-decoration:none;display:inline-block}
+.tiny:hover{border-color:var(--accent);color:var(--accent2)}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin-top:26px;flex-wrap:wrap}
+.note{background:#fdf6ea;border:1px solid #e8d5b0;border-radius:13px;padding:16px 19px;margin:26px 0 0;font-size:14.5px}
+.note h3{margin:.1em 0 .45em;font-size:16px;color:#8a5717}
+.note p{margin:.3em 0}
+footer{text-align:center;color:var(--ink2);font-size:13px;margin-top:40px;line-height:1.9}
+@media(max-width:520px){.wrap{padding:14px 16px 70px}h1{font-size:21px}.sec{padding:13px 14px}
+ .bar{margin:18px -16px 0;padding:9px 16px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<a class="back" href="his.html">← 回歷史段考原題目錄</a>
+<header>
+  <div class="kick">七上歷史　·　第 3 章　·　課本 p.120–122</div>
+  <h1>3-1 歐洲人與原住民</h1>
+  <div class="sub">這一節有 <b>13</b> 題學校段考原題　·　答完會展開解析　·　其中 5 題是<b>非官方解答</b>（學校沒公布答案）</div>
+</header>
+<div class="bar">
+  <span>本節進度</span><div class="tr"><div class="fl" id="pf"></div></div>
+  <span><b id="pd">0</b> / 13 題</span>
+  <button class="tiny" id="rst">清除本節</button>
+</div>
+<div class="sec"><div class="q" id="q-112-1-1-30" data-ans="C" data-src="official"><div class="qs"><span class="qn">1</span>擁有奇岩美石的野柳地質公園，是大屯山餘脈延伸至海中的岬角，受到風化、海蝕等作用，造就了蕈狀岩、海蝕洞等奇景，是揚名國際的天然風景名勝地。其中，「女王頭」更是野柳具代表性的地標與熱門打卡點。野柳地名由來有一說法：歐洲人抵達北台灣，分別在雞籠(今基隆和平島)與淡水建城。帆船航行常在危險的野柳岬角海域擱淺，上岸又看到很多可怕的巨大人頭(蕈狀岩)，因而命名「魔鬼岬」-Punta Diablos，Punta 是岬角，Diablos 是魔鬼。野柳的台語iá-liú，即來自Diablo，其d 與b 聲母在口語中脫落成ialo。請問此歐洲語文應該是下列何者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>英國</button><button class="opt" data-k="B"><span class="k">B</span>葡萄牙</button><button class="opt" data-k="C"><span class="k">C</span>西班牙</button><button class="opt" data-k="D"><span class="k">D</span>荷蘭</button></div><div class="fb"></div><div class='why'><p>線索是「歐洲人抵達北臺灣，分別在雞籠和淡水建城」，地名又取成西班牙文的 Diablos。課本第 122 頁：西班牙人以武力降服雞籠、淡水的原住民，像「三貂角」這種地名就是西班牙人取的，所以選 C。荷蘭人在南部（熱蘭遮城附近）；英國、葡萄牙沒有在臺灣北部建城。</p></div><div class="from">112 學年度上學期　第 1 次段考　第 30 題</div></div><div class="q" id="q-112-1-2-21" data-ans="C" data-src="official"><div class="qs"><span class="qn">2</span>歷史老師逛古玩市場時買到一份古文書，發現這是一份清帝國統治時期，漢人與原住民買賣土地時簽訂的雙語契約。請問：關於此文書，下列說法何者有誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>此契約又叫番仔契</button><button class="opt" data-k="B"><span class="k">B</span>契約中的雙語，應該是指漢文與新港文</button><button class="opt" data-k="C"><span class="k">C</span>是以羅馬字母拼寫凱達格蘭族語而來</button><button class="opt" data-k="D"><span class="k">D</span>此文字是荷蘭統治臺灣所留下的影響</button></div><div class="fb"></div><div class='why'><p>清代漢人和原住民用雙語簽的土地契約叫「番仔契」（課本第 121 頁）。荷蘭傳教士教西拉雅族用羅馬字母拼寫自己的語言，就是新港文。A、B、D 都對；C 說拼寫的是凱達格蘭族語，錯，應該是西拉雅族。題目找「有誤」，選 C。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 21 題</div></div><div class="q" id="q-112-1-2-29" data-ans="D" data-src="official"><div class="qs"><span class="qn">3</span>《熱蘭遮城日誌》為荷蘭聯合東印度公司派駐臺灣長官所寫的日記，目前留存在荷蘭國家總檔案館，是 17 世紀臺灣史的珍貴史料之一。下列哪一事件不可能會記載在《熱蘭遮城日誌》中？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>為提高作物產量，曾引進新作物與耕牛</button><button class="opt" data-k="B"><span class="k">B</span>透過長老對原住民部落進行間接統治</button><button class="opt" data-k="C"><span class="k">C</span>使得臺灣原住民有了最早書寫的文字</button><button class="opt" data-k="D"><span class="k">D</span>曾與麻豆社結盟壓制漢人及其他各社的反抗</button></div><div class="fb"></div><div class='why'><p>熱蘭遮城日誌是荷蘭人寫的。B 透過長老間接統治、C 新港文讓原住民有了文字，都是荷蘭時期的事（課本第 121 頁）。D 錯：荷蘭人的盟友是新港社，麻豆社是被荷蘭和新港社聯手攻打的對象（1635 年麻豆社之役，課本第 120 頁）。題目找「不可能」，選 D。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 29 題</div></div><div class="q" id="q-112-1-2-32" data-ans="A" data-src="official"><div class="qs"><span class="qn">4</span>17世紀初，有一群居住在臺灣北部的甲原住民，被認為是凱達格蘭族的一支，他們通曉漢語等外語，並擅長漁獵、操舟和外人接觸頻繁，曾與當時隨軍隊來臺而進駐北臺灣的乙國傳教士有接觸。請問：上文中提到的甲原住民與乙國傳教士，應該是指？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲：馬賽人、乙：西班牙</button><button class="opt" data-k="B"><span class="k">B</span>甲：賽夏族、乙：葡萄牙</button><button class="opt" data-k="C"><span class="k">C</span>甲：噶瑪蘭族、乙：西班牙</button><button class="opt" data-k="D"><span class="k">D</span>甲：西拉雅族、乙：荷蘭</button></div><div class="fb"></div><div class='why'><p>線索：臺灣北部、凱達格蘭族的一支、擅長操舟、和外人交易，就是馬賽人（課本第 122 頁圖說）；隨軍隊進駐北臺灣傳教的是西班牙人。選 A。荷蘭和西拉雅族都在南部。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 32 題</div></div><div class="q" id="q-112-1-2-34" data-ans="A" data-src="official"><div class="qs"><span class="qn">5</span>1652年臺灣南部發生一起事件，使得統治者改變其統治策略，例如：嚴格禁止漢人持有武器、將赤崁的竹城改建成磚石堡壘，並命名為普羅民遮城。請問：該起事件為下列何者？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>郭懷一事件</button><button class="opt" data-k="B"><span class="k">B</span>朱一貴事件</button><button class="opt" data-k="C"><span class="k">C</span>麻豆社之役</button><button class="opt" data-k="D"><span class="k">D</span>新港社之役</button></div><div class="fb"></div><div class='why'><p>1652 年、臺灣南部、統治者之後嚴禁漢人持有武器，表示是漢人反抗荷蘭人。課本第 120 頁：1652 年郭懷一領導漢人抗荷，結果失敗，選 A。麻豆社之役是 1635 年荷蘭打原住民；朱一貴事件在清代。</p></div><div class="from">112 學年度上學期　第 2 次段考　第 34 題</div></div><div class="q" id="q-113-1-2-31" data-ans="D" data-src="official"><div class="qs"><span class="qn">6</span>《校園歷史報》記者頌恩的報導：「此文件俗稱「番仔契」，(甲)是由漢人與原住民所簽訂的土地契約。文件上的文字被稱為「新港文」，(乙)是十七世紀荷蘭人統治臺灣時，為了統治和傳教之便，傳教士以(丙) 羅馬文字拼寫(丁)凱達格蘭族語言，其中以新港社留下文件最多，故稱「新港文書」。請問，頌恩的報導何處錯誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>甲</button><button class="opt" data-k="B"><span class="k">B</span>乙</button><button class="opt" data-k="C"><span class="k">C</span>丙</button><button class="opt" data-k="D"><span class="k">D</span>丁</button></div><div class="fb"></div><div class='why'><p>新港文是荷蘭傳教士教西拉雅族用羅馬字母拼寫自己的語言（課本第 121 頁），不是凱達格蘭族。丁錯，選 D。甲番仔契是漢人和原住民簽的土地契約，乙、丙也都對。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 31 題</div></div><div class="q" id="q-113-1-2-33" data-ans="C" data-src="official"><div class="qs"><span class="qn">7</span>荷蘭總督曾說：「臺灣真是一頭好乳牛」。荷蘭人統治臺灣並非想建設臺灣，而是盡可能的榨取利益。關於荷蘭人對臺灣的統治，何者有誤？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>授予長老權力，實行間接統治</button><button class="opt" data-k="B"><span class="k">B</span>曾聯合原住民，鎮壓反抗的郭懷一</button><button class="opt" data-k="C"><span class="k">C</span>強迫原住民學習荷蘭文以讀聖經</button><button class="opt" data-k="D"><span class="k">D</span>各社長老必須定期參加地方會議</button></div><div class="fb"></div><div class='why'><p>課本第 121 頁：荷蘭透過長老間接統治、長老每年參加地方會議（A、D），也曾聯合新港社壓制郭懷一（B，課本第 120 頁）。C 錯：傳教士是教西拉雅族用羅馬字母拼寫「自己的語言」（新港文），不是強迫學荷蘭文，選 C。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 33 題</div></div><div class="q" id="q-113-1-2-34" data-ans="D" data-src="official"><div class="qs"><span class="qn">8</span>下列關於荷蘭人與西班牙人在臺傳教的敘述，何者正確？</div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>荷蘭人為取得臺灣利益，積極傳播天主教</button><button class="opt" data-k="B"><span class="k">B</span>荷蘭人主要傳教的對象多為漢人</button><button class="opt" data-k="C"><span class="k">C</span>西班牙人主要在南臺灣地區傳教</button><button class="opt" data-k="D"><span class="k">D</span>西班牙人在臺時間不長，但仍積極傳播天主教</button></div><div class="fb"></div><div class='why'><p>課本第 121–122 頁：荷蘭在南部對原住民傳基督教；西班牙在北部傳天主教。A 荷蘭不是天主教；B 對象是原住民不是漢人；C 西班牙在北臺灣。D 西班牙在臺時間不長、後來重視度降低，但仍傳播天主教，選 D。</p></div><div class="from">113 學年度上學期　第 2 次段考　第 34 題</div></div><div class="q" id="q-114-1-1-23" data-ans="A" data-src="ai"><div class="qs"><span class="qn">9</span>臺灣一齣歌仔戲中的主角曾說出了下列的台詞：「大員人、住大員、安分又守己；紅毛番、為徵稅、藉勢將人欺，在港口、抓偷渡、手段太卑鄙；想當初、不應該、繳糧又繳錢……。諸君為紅毛所虐，不如起而一戰，否則亦一死已。」依據此台詞，請問，這齣歌仔戲的主角為下列何人？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>郭懷一</button><button class="opt" data-k="B"><span class="k">B</span>鄭芝龍</button><button class="opt" data-k="C"><span class="k">C</span>顏思齊</button><button class="opt" data-k="D"><span class="k">D</span>沈有容</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (A)。</p><p>台詞裡的「紅毛番」是當時漢人對荷蘭人的稱呼，「大員」在今天的臺南；漢人受不了荷蘭人收稅欺壓而起來反抗。課本第 120 頁：1652 年郭懷一領導漢人發動抗荷行動，結果失敗，選 A。其他三位都不是領導漢人抗荷的人。</p></div><div class="from">114 學年度上學期　第 1 次段考　第 23 題</div></div><div class="q" id="q-114-1-2-19" data-ans="A" data-src="ai"><div class="qs"><span class="qn">10</span>十七世紀出現的「新港文」，可說是台灣原住民首次使用的文字，意義深遠。而今日仍留下為數眾多的「新港文書」，成為豐富的文化資產。以下關於此一文字的敘述何者「錯誤」？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>隨著荷蘭統治台灣的結束便不再使用</button><button class="opt" data-k="B"><span class="k">B</span>有助於荷蘭統治時期基督教的傳播</button><button class="opt" data-k="C"><span class="k">C</span>為西拉雅族所使用的文字</button><button class="opt" data-k="D"><span class="k">D</span>新港文書又可稱為「番仔契」</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (A)。</p><p>課本第 121 頁圖說：直到 19 世紀前期，南部的西拉雅族仍用新港文和漢人簽土地契約（番仔契）。所以 A「荷蘭統治結束就不再使用」是錯的，選 A。B 方便傳基督教、C 西拉雅族使用、D 又叫番仔契，都對。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 19 題</div></div><div class="q" id="q-114-1-2-25" data-ans="A" data-src="ai"><div class="qs"><span class="qn">11</span>十七世紀荷蘭和西班牙人勢力相繼進入台灣，不僅將台灣帶進世界歷史發展的舞台，也造成原住民的生活方式的改變。兩者對台灣原住民的治理有許多相近之處，以下敘述何者正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>兩國都先採武力方式降服原住民</button><button class="opt" data-k="B"><span class="k">B</span>兩國都曾打擊中部大肚王的勢力</button><button class="opt" data-k="C"><span class="k">C</span>兩國都向原住民傳播天主教</button><button class="opt" data-k="D"><span class="k">D</span>兩國都協助原住民創造文字</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (A)。</p><p>課本第 120、122 頁：荷蘭人先以武力征服原住民，再和歸順的社結盟；西班牙人以武力降服雞籠、淡水的原住民，再加以安撫。兩國都先用武力，A 對。B 打擊大肚王的是荷蘭和鄭氏；C 荷蘭傳基督教、西班牙傳天主教；D 只有荷蘭教西拉雅族用羅馬字母拼寫語言。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 25 題</div></div><div class="q" id="q-114-1-2-29" data-ans="D" data-src="ai"><div class="qs"><span class="qn">12</span>荷蘭聯合東印度公司利用台灣作為貿易的轉運站，曾為公司創造豐富利潤，連當時荷蘭官員都曾說：「台灣真是公司的一頭好乳牛」。以下有關荷蘭在台貿易情況的敘述何者正確？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>以出口台灣的茶葉、香料為主</button><button class="opt" data-k="B"><span class="k">B</span>直接主導原住民貿易，以彰顯荷蘭人的強權</button><button class="opt" data-k="C"><span class="k">C</span>進口以軍用物資為大宗以對抗鄭成功的勢力</button><button class="opt" data-k="D"><span class="k">D</span>選擇與漢人合作，由漢人與原住民進行貿易</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (D)。</p><p>課本第 121 頁：鹿皮是荷蘭人的重要貿易商品，荷蘭人透過漢人與原住民交易取得鹿皮，D 對。A 茶葉是清代開港後的出口品；B 荷蘭不是直接和原住民交易；C 課本沒有這種說法。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 29 題</div></div><div class="q" id="q-114-1-2-32" data-ans="B" data-src="ai"><div class="qs"><span class="qn">13</span>十七世紀大航海時代中，台灣原住民分別面對外來荷蘭、西班牙和鄭氏政權的衝擊，使得部分族群的文化和生活方式受到深刻的影響。根據所學判斷此一時期，下列哪一支原住民族改變最大？<span class='tg ai'>非官方解答</span></div><div class="opts"><button class="opt" data-k="A"><span class="k">A</span>噶瑪蘭族</button><button class="opt" data-k="B"><span class="k">B</span>西拉雅族</button><button class="opt" data-k="C"><span class="k">C</span>凱達格蘭族</button><button class="opt" data-k="D"><span class="k">D</span>阿美族</button></div><div class="fb"></div><div class='why'><p class='unoff'>非官方解答：學校沒有公布這一卷的答案，這是依課本推定的答案 (B)。</p><p>課本第 120–121 頁：荷蘭統治南部，盟友新港社、被攻打的麻豆社都是西拉雅族；傳教士教西拉雅族用羅馬字母寫自己的語言（新港文），不少人接受基督教。西拉雅族受外來者影響最大，選 B。</p></div><div class="from">114 學年度上學期　第 2 次段考　第 32 題</div></div></div>
+<div class="nav2"><span></span><a class="tiny" href="his-3-2.html">3-2 鄭氏政權與原住民 →</a></div>
+<div style="text-align:center;margin-top:22px"><a class="back" href="his.html">← 回歷史段考原題目錄</a></div>
+
+<footer>段考試題取自某國中 112–114 學年度七年級上學期社會科段考試卷<br>題目重新排版並依翰林版課本章節重新歸類　·　僅供個人學習、非商業使用</footer>
+</div>
+<script>
+(function(){
+"use strict";
+var KEY="jhs7his-exam-v1", st={};
+try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){st={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+var TOTAL=13;
+function paint(box,pick){
+  var acc=box.dataset.ans.split("|"), ok=acc.indexOf(pick)>=0, fb=box.querySelector(".fb");
+  var voidq=box.dataset.src==="void";
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.classList.add("done");
+    if(!voidq && acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); b.classList.add(ok?"right":"wrong"); }
+  });
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = voidq ? "送分題：選哪個都算對，看下面的說明" :
+    (ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick));
+  var why=box.querySelector(".why"); if(why) why.classList.add("on");
+}
+function prog(){
+  var n=0;
+  document.querySelectorAll(".q").forEach(function(b){ if(st[b.id]) n++; });
+  document.getElementById("pd").textContent=n;
+  document.getElementById("pf").style.width=(TOTAL?n/TOTAL*100:0)+"%";
+}
+document.querySelectorAll(".q").forEach(function(box){
+  box.querySelectorAll(".opt").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(box.dataset.locked) return;
+      box.dataset.locked="1";
+      st[box.id]=b.dataset.k; save(); paint(box,b.dataset.k); prog();
+    });
+  });
+  if(st[box.id]){ box.dataset.locked="1"; paint(box,st[box.id]); }
+});
+prog();
+document.getElementById("rst").addEventListener("click",function(){
+  document.querySelectorAll(".q").forEach(function(b){ delete st[b.id]; });
+  save(); location.reload();
+});
+})();
+</script>
+</body>
+</html>
