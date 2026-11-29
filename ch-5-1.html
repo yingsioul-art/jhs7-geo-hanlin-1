@@ -140,13 +140,14 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
 var TOTAL=6;
 function paint(box,pick){
   var ans=box.dataset.ans, fb=box.querySelector(".fb");
+  var acc=ans.split("|"), ok=acc.indexOf(pick)>=0;   // "A|B"＝兩個都算對（疑義題照正確答案判分）
   box.querySelectorAll(".opt").forEach(function(b){
     b.classList.add("done");
-    if(b.dataset.k===ans) b.classList.add("right");
-    if(b.dataset.k===pick){ b.classList.add("pick"); if(pick!==ans) b.classList.add("wrong"); }
+    if(acc.indexOf(b.dataset.k)>=0) b.classList.add("right");
+    if(b.dataset.k===pick){ b.classList.add("pick"); if(!ok) b.classList.add("wrong"); }
   });
-  fb.className="fb on "+(pick===ans?"y":"n");
-  fb.textContent = pick===ans ? "答對了" : ("答案是 "+ans+"　·　你選的是 "+pick);
+  fb.className="fb on "+(ok?"y":"n");
+  fb.textContent = ok ? "答對了" : ("答案是 "+acc.join(" 或 ")+"　·　你選的是 "+pick);
   var why=box.querySelector(".why"); if(why) why.classList.add("on");
 }
 function prog(){
